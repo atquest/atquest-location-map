@@ -1,0 +1,897 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fi\n"
+"Language-Team: atQuest\n"
+"Last-Translator: atQuest\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-14T12:03:20+00:00\n"
+"POT-Creation-Date: 2026-12-13T16:33:10+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Project-Id-Version: atQuest Location Map 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/atquest-location-map\n"
+"X-Domain: atquest-location-map\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: atquest-location-map.php:3
+#: includes/privacy.php:77
+#: includes/settings.php:20
+#: includes/settings.php:21
+#: includes/shortcode.php:24
+#: assets/block.js:11
+msgid "atQuest Location Map"
+msgstr "atQuest Location Map"
+
+#. Description of the plugin
+#: atquest-location-map.php:4
+msgid "Show published locations on a map with a location list and click-to-load tiles."
+msgstr "Näytä julkaistut sijainnit kartalla ja luettelossa. Karttatiilet ladataan napsautuksesta."
+
+#. Author of the plugin
+#: atquest-location-map.php:8
+msgid "atQuest"
+msgstr "atQuest"
+
+#: includes/connection.php:19
+msgid "Access denied. Reload the settings page and try again."
+msgstr "Pääsy evätty. Lataa asetussivu uudelleen ja yritä uudestaan."
+
+#: includes/connection.php:33
+msgid "The API key is invalid. Check the characters and length."
+msgstr "API-avain ei kelpaa. Tarkista merkit ja avaimen pituus."
+
+#: includes/connection.php:51
+msgid "The API key is missing or invalid. Enter a valid key and try again."
+msgstr "API-avain puuttuu tai ei kelpaa. Anna kelvollinen avain ja yritä uudelleen."
+
+#: includes/connection.php:53
+msgid "Save a valid tile provider before testing."
+msgstr "Tallenna kelvollinen karttapalvelu ennen testausta."
+
+#: includes/connection.php:84
+msgid "Could not reach the tile provider. Check the connection and try again."
+msgstr "Karttapalveluun ei saatu yhteyttä. Tarkista yhteys ja yritä uudelleen."
+
+#: includes/connection.php:90
+msgid "Connection successful. The provider returned an image."
+msgstr "Yhteys onnistui. Palveluntarjoaja palautti kuvan."
+
+#: includes/connection.php:94
+msgid "The provider refused the request. Check the API key and domain restrictions."
+msgstr "Palveluntarjoaja hylkäsi pyynnön. Tarkista API-avain ja verkkotunnusrajoitukset."
+
+#: includes/connection.php:95
+msgid "The provider refused the request. Check your domain registration."
+msgstr "Palveluntarjoaja hylkäsi pyynnön. Tarkista verkkotunnuksesi rekisteröinti."
+
+#: includes/connection.php:96
+msgid "The provider refused the tile request. Check the URL and provider terms."
+msgstr "Palveluntarjoaja hylkäsi karttatiilipyynnön. Tarkista verkko-osoite ja palveluntarjoajan ehdot."
+
+#: includes/connection.php:100
+msgid "Too many requests. Wait before testing again."
+msgstr "Liikaa pyyntöjä. Odota hetki ennen uutta testiä."
+
+#: includes/connection.php:102
+msgid "Unexpected response. The provider did not return a tile image."
+msgstr "Odottamaton vastaus. Palveluntarjoaja ei palauttanut karttatiiltä."
+
+#. translators: %d: post ID when both title and place are empty.
+#: includes/data.php:206
+#, php-format
+msgid "Location %d"
+msgstr "Sijainti %d"
+
+#: includes/editor.php:31
+msgid "Map location"
+msgstr "Sijainti kartalla"
+
+#: includes/editor.php:43
+msgid "Invalid coordinates. Enter latitude from -90 to 90 and longitude from -180 to 180. The previous location is unchanged."
+msgstr "Virheelliset koordinaatit. Anna leveysaste väliltä -90–90 ja pituusaste väliltä -180–180. Aiempi sijainti säilyi ennallaan."
+
+#: includes/editor.php:75
+msgid "This post has no map location yet."
+msgstr "Tälle artikkelille ei ole vielä määritetty sijaintia kartalla."
+
+#: includes/editor.php:79
+msgid "Manual location"
+msgstr "Käsin määritetty sijainti"
+
+#: includes/editor.php:79
+msgid "Location from place name"
+msgstr "Paikannimen perusteella määritetty sijainti"
+
+#: includes/editor.php:116
+#: includes/editor.php:119
+msgid "Place"
+msgstr "Paikka"
+
+#: includes/editor.php:128
+msgid "View on OpenStreetMap"
+msgstr "Näytä OpenStreetMap-kartalla"
+
+#: includes/editor.php:131
+msgid "Latitude, longitude"
+msgstr "Leveysaste, pituusaste"
+
+#: includes/editor.php:134
+msgid "Example: 12.34, -56.78 or 12,34; -56,78. Clear the field to remove the override and use the place name if geocoding is enabled."
+msgstr "Esimerkki: 12.34, -56.78 tai 12,34; -56,78. Tyhjennä kenttä, jos haluat poistaa käsin annetut koordinaatit. Jos geokoodaus on käytössä, sijainti määritetään silloin paikannimen perusteella."
+
+#: includes/editor.php:295
+msgid "No location found. Check the place name or enter coordinates."
+msgstr "Sijaintia ei löytynyt. Tarkista paikannimi tai anna koordinaatit."
+
+#: includes/geocode.php:37
+msgid "The search service is busy. Save again later to look up this place."
+msgstr "Hakupalvelu on varattu. Voit hakea paikkaa tallentamalla artikkelin myöhemmin uudelleen."
+
+#: includes/geocode.php:81
+msgid "The search service did not return a valid response. Try again later."
+msgstr "Hakupalvelu ei antanut kelvollista vastausta. Yritä myöhemmin uudelleen."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:32
+#, php-format
+msgid "Your browser requests map tiles only from this website. The website obtains them from %s."
+msgstr "Selaimesi pyytää karttatiiliä vain tältä sivustolta. Sivusto hakee ne palvelusta %s."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:35
+#, php-format
+msgid "Loading this map sends your IP address and this website’s address to %s."
+msgstr "Kun lataat tämän kartan, IP-osoitteesi ja tämän sivuston osoite lähetetään palveluun %s."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:38
+#, php-format
+msgid "%s may place a cookie."
+msgstr "%s voi asettaa evästeen."
+
+#: includes/privacy.php:96
+msgid "This is a suggested text based on your current map settings. Check whether it matches your website. It is not legal advice."
+msgstr "Tämä tekstiehdotus perustuu nykyisiin kartta-asetuksiisi. Tarkista, sopiiko se sivustollesi. Teksti ei ole oikeudellinen neuvo."
+
+#. translators: %s: host of the configured place search service.
+#: includes/privacy.php:99
+#, php-format
+msgid "The plugin sends the place names of your locations to %s when an editor saves a page. Visitors’ data is not sent. If a place name relates to a person, mention this in your privacy policy."
+msgstr "Kun päätoimittaja tallentaa sivun, lisäosa lähettää sijaintiesi paikannimet palveluun %s. Kävijöiden tietoja ei lähetetä. Jos paikannimi liittyy henkilöön, mainitse siitä tietosuojaselosteessasi."
+
+#. translators: %1$s: tile provider name.
+#: includes/privacy.php:105
+#, php-format
+msgid "Our website shows a map with data from %1$s. Your browser requests the map from our website. Our server obtains the map from %1$s and stores a copy. %1$s does not receive your IP address from us. Our server processes your IP address, as it does for every visit."
+msgstr "Sivustollamme näkyvän kartan tiedot ovat peräisin palvelusta %1$s. Selaimesi pyytää karttaa sivustoltamme. Palvelimemme hakee kartan palvelusta %1$s ja tallentaa siitä kopion. %1$s ei saa meiltä IP-osoitettasi. Palvelimemme käsittelee IP-osoitettasi kuten jokaisella käynnillä."
+
+#: includes/privacy.php:106
+msgid "“Turn off map” below a map turns off that map on the page you are viewing. It does not affect other pages."
+msgstr "Valitsemalla kartan alta ”Poista kartta käytöstä” poistat kyseisen kartan käytöstä katselemallasi sivulla. Valinta ei vaikuta muihin sivuihin."
+
+#. translators: 1: tile provider name, 2: provider privacy policy URL.
+#: includes/privacy.php:109
+#, php-format
+msgid "Our website shows a map from %1$s. The map loads only after you choose to load it or accept it in our consent banner. Your browser then contacts %1$s directly. %1$s receives your IP address, the address of our website, technical browser data and the map area you view. Read the privacy policy of %1$s: %2$s."
+msgstr "Sivustollamme näkyy palvelun %1$s kartta. Kartta ladataan vasta, kun valitset sen lataamisen tai hyväksyt sen suostumusbannerissamme. Selaimesi ottaa silloin suoraan yhteyttä palveluun %1$s. %1$s saa IP-osoitteesi, sivustomme osoitteen, selaimesi tekniset tiedot ja katselemasi kartta-alueen. Lue palvelun %1$s tietosuojaseloste: %2$s."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:112
+#, php-format
+msgid "%s may place a cookie named _cfuvid. It expires when you close your browser."
+msgstr "%s voi asettaa evästeen nimeltä _cfuvid. Se vanhenee, kun suljet selaimesi."
+
+#: includes/privacy.php:115
+msgid "If you ask us to remember your choice, we store the name of the map provider and an expiry date in your browser for up to 6 months."
+msgstr "Jos pyydät meitä muistamaan valintasi, tallennamme karttapalvelun tarjoajan nimen ja vanhenemispäivän selaimeesi enintään 6 kuukaudeksi."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:118
+#, php-format
+msgid "“Turn off map” below a map turns off that map on the page you are viewing and deletes a remembered choice. If you accepted the map in our consent banner, withdraw your consent there. Until you do, the map loads again on the next page that shows it. Data already sent to %s is covered by its own privacy policy."
+msgstr "Valitsemalla kartan alta ”Poista kartta käytöstä” poistat kyseisen kartan käytöstä katselemallasi sivulla ja samalla poistat tallennetun valinnan. Jos hyväksyit kartan suostumusbannerissamme, peruuta suostumuksesi siellä. Siihen asti kartta ladataan uudelleen seuraavalla sivulla, jolla se näkyy. Palveluun %s jo lähetettyihin tietoihin sovelletaan palvelun omaa tietosuojaselostetta."
+
+#: includes/provider-validation.php:119
+msgid "Use a public HTTPS service on port 443."
+msgstr "Käytä julkista HTTPS-palvelua portissa 443."
+
+#: includes/providers.php:16
+msgid "Default"
+msgstr "Oletus"
+
+#: includes/providers.php:35
+msgid "Provider: OpenStreetMap Foundation, United Kingdom. According to its privacy policy it receives the IP address and referring website and uses a global network of cache servers. We measured no cookies."
+msgstr "Palveluntarjoaja: OpenStreetMap Foundation, Yhdistynyt kuningaskunta. Tietosuojaselosteensa mukaan säätiö saa IP-osoitteen ja viittaavan sivuston osoitteen ja käyttää maailmanlaajuista välimuistipalvelinten verkkoa. Mittauksissamme emme havainneet evästeitä."
+
+#: includes/providers.php:36
+msgid "Free, without a service guarantee. OpenStreetMap discourages server caching and requires compliance with its tile usage policy."
+msgstr "Maksuton, ei palvelutakuuta. OpenStreetMap ei suosittele tallentamista palvelimen välimuistiin ja edellyttää karttatiilien käyttöehtojen noudattamista."
+
+#: includes/providers.php:42
+msgid "PDOK BRT (Netherlands only)"
+msgstr "PDOK BRT (vain Alankomaat)"
+
+#: includes/providers.php:45
+msgid "Standard"
+msgstr "Vakio"
+
+#: includes/providers.php:46
+msgid "Gray"
+msgstr "Harmaa"
+
+#: includes/providers.php:47
+msgid "Pastel"
+msgstr "Pastelli"
+
+#: includes/providers.php:48
+msgid "Water"
+msgstr "Vesi"
+
+#: includes/providers.php:54
+msgid "Provider: Kadaster, the Netherlands. According to its privacy policy it records IP addresses and any referring website. The location of its servers is not stated. We measured no cookies."
+msgstr "Palveluntarjoaja: Kadaster, Alankomaat. Tietosuojaselosteensa mukaan Kadaster kirjaa IP-osoitteet ja mahdollisen viittaavan sivuston. Palvelinten sijaintia ei ilmoiteta. Mittauksissamme emme havainneet evästeitä."
+
+#: includes/providers.php:55
+msgid "Free for commercial and personal use under CC BY 4.0. No server caching restriction was found."
+msgstr "Maksuton sekä kaupalliseen käyttöön että yksityiskäyttöön CC BY 4.0 -lisenssillä. Emme löytäneet rajoituksia palvelimen välimuistin käytölle."
+
+#: includes/providers.php:64
+msgid "Streets v4"
+msgstr "Streets v4"
+
+#: includes/providers.php:65
+msgid "Base v4"
+msgstr "Base v4"
+
+#: includes/providers.php:72
+msgid "Open API keys and select New key."
+msgstr "Avaa ”API keys” ja valitse ”New key”."
+
+#: includes/providers.php:73
+msgid "Set the domain restrictions below."
+msgstr "Määritä verkkotunnusrajoitukset alla."
+
+#: includes/providers.php:74
+msgid "Save and copy the key."
+msgstr "Tallenna avain ja kopioi se."
+
+#: includes/providers.php:77
+msgid "Find Allowed HTTP origins in the key settings."
+msgstr "Etsi avaimen asetuksista kohta ”Allowed HTTP origins”."
+
+#: includes/providers.php:78
+msgid "Enter one domain per line. Use example.org for the main domain and *.example.org for its subdomains."
+msgstr "Anna yksi verkkotunnus riviä kohti. Käytä pääverkkotunnukselle muotoa example.org ja sen aliverkkotunnuksille muotoa *.example.org."
+
+#: includes/providers.php:82
+msgid "Provider: MapTiler, Switzerland. According to its documentation it uses a worldwide network and keeps security data for up to 2 months. We measured one session cookie, _cfuvid, without a valid key."
+msgstr "Palveluntarjoaja: MapTiler, Sveitsi. Dokumentaationsa mukaan MapTiler käyttää maailmanlaajuista verkkoa ja säilyttää tietoturvatietoja enintään 2 kuukautta. Ilman kelvollista avainta tehdyssä mittauksessa havaitsimme yhden istuntoevästeen, _cfuvid."
+
+#: includes/providers.php:83
+msgid "100,000 requests per month for non-commercial use only. Server caching requires a separate agreement."
+msgstr "100 000 pyyntöä kuukaudessa vain ei-kaupalliseen käyttöön. Palvelimen välimuistiin tallentaminen edellyttää erillistä sopimusta."
+
+#: includes/providers.php:91
+msgid "Alidade Smooth"
+msgstr "Alidade Smooth"
+
+#: includes/providers.php:92
+msgid "Alidade Smooth Dark"
+msgstr "Alidade Smooth Dark"
+
+#: includes/providers.php:99
+#: includes/providers.php:122
+msgid "Open the dashboard."
+msgstr "Avaa ohjausnäkymä."
+
+#: includes/providers.php:100
+msgid "Choose Manage Properties and select your website."
+msgstr "Valitse ”Manage Properties” ja sitten oma sivustosi."
+
+#: includes/providers.php:101
+msgid "Add your domain under Authentication Configuration."
+msgstr "Lisää verkkotunnuksesi kohtaan ”Authentication Configuration”."
+
+#: includes/providers.php:104
+msgid "Provider: Stadia Maps, United States. This plugin uses its EU address. According to its documentation that traffic is processed in Frankfurt and Paris, and its map addresses use no cookies. We measured no cookies."
+msgstr "Palveluntarjoaja: Stadia Maps, Yhdysvallat. Tämä lisäosa käyttää palveluntarjoajan EU-osoitetta. Palveluntarjoajan dokumentaation mukaan kyseinen liikenne käsitellään Frankfurtissa ja Pariisissa eikä sen karttaosoitteissa käytetä evästeitä. Mittauksissamme emme havainneet evästeitä."
+
+#: includes/providers.php:105
+msgid "200,000 credits per month for non-commercial use only."
+msgstr "200 000 käyttöyksikköä kuukaudessa vain ei-kaupalliseen käyttöön."
+
+#: includes/providers.php:113
+msgid "Cycle"
+msgstr "Cycle"
+
+#: includes/providers.php:114
+msgid "Transport"
+msgstr "Transport"
+
+#: includes/providers.php:121
+msgid "Register or sign in."
+msgstr "Rekisteröidy tai kirjaudu sisään."
+
+#: includes/providers.php:123
+msgid "Copy the API key."
+msgstr "Kopioi API-avain."
+
+#. translators: 1: linked map provider, 2: linked data provider.
+#: includes/providers.php:127
+#, php-format
+msgid "Maps © %1$s, Data %2$s"
+msgstr "Kartat © %1$s, tiedot %2$s"
+
+#: includes/providers.php:131
+msgid "Provider: Thunderforest, United Kingdom. According to its data processing agreement it processes data in Germany and the United States and keeps IP logs for 45 days. We measured no cookies without a valid key."
+msgstr "Palveluntarjoaja: Thunderforest, Yhdistynyt kuningaskunta. Tietojenkäsittelysopimuksensa mukaan Thunderforest käsittelee tietoja Saksassa ja Yhdysvalloissa ja säilyttää IP-lokeja 45 päivää. Ilman kelvollista avainta tehdyssä mittauksessa emme havainneet evästeitä."
+
+#: includes/providers.php:132
+msgid "150,000 tiles per month. Commercial use on the free plan is unconfirmed."
+msgstr "150 000 karttatiiltä kuukaudessa. Ei ole vahvistettu, saako maksutonta tilausta käyttää kaupallisiin tarkoituksiin."
+
+#: includes/providers.php:137
+msgid "Custom"
+msgstr "Mukautettu"
+
+#: includes/providers.php:140
+msgid "You chose this provider yourself. Check its privacy policy for the data it receives, its cookies and the countries involved."
+msgstr "Olet valinnut tämän palveluntarjoajan itse. Tarkista sen tietosuojaselosteesta, mitä tietoja se saa, mitä evästeitä se käyttää ja mitä maita asia koskee."
+
+#: includes/providers.php:141
+msgid "Check usage limits and permissions with your provider."
+msgstr "Tarkista käyttörajat ja luvat palveluntarjoajaltasi."
+
+#: includes/settings.php:50
+msgid "Locations"
+msgstr "Sijainnit"
+
+#: includes/settings.php:56
+msgid "Geocoding"
+msgstr "Geokoodaus"
+
+#: includes/settings.php:105
+msgid "Choose a public post type and a place source."
+msgstr "Valitse julkinen sisältötyyppi ja paikannimen lähde."
+
+#: includes/settings.php:109
+msgid "Choose a published parent of this type or select Any parent."
+msgstr "Valitse tämäntyyppinen julkaistu yläsivu tai ”Kaikki yläsivut”."
+
+#: includes/settings.php:111
+msgid "Enter a metadata key of up to 255 letters, digits, underscores, dots or hyphens."
+msgstr "Anna enintään 255 merkin pituinen metatietoavain. Käytä vain kirjaimia, numeroita, alaviivoja, pisteitä ja yhdysmerkkejä."
+
+#: includes/settings.php:113
+msgid "Only an administrator can select a protected field."
+msgstr "Vain ylläpitäjä voi valita suojatun kentän."
+
+#: includes/settings.php:115
+msgid "Enter the row label for the place in the first table."
+msgstr "Anna paikan riviotsikko ensimmäisessä taulukossa."
+
+#: includes/settings.php:180
+msgid "Enter comma-separated ISO two-letter country codes. Geocoding has been disabled."
+msgstr "Anna kaksikirjaimiset ISO-maakoodit pilkuilla eroteltuina. Geokoodaus on poistettu käytöstä."
+
+#: includes/settings.php:181
+msgid "Enter a public HTTPS search URL on port 443 without credentials, parameters or a fragment. Geocoding has been disabled."
+msgstr "Anna julkinen HTTPS-hakuosoite portissa 443 ilman kirjautumistietoja, parametreja tai fragmenttia. Geokoodaus on poistettu käytöstä."
+
+#: includes/settings.php:209
+msgid "Save Changes"
+msgstr "Tallenna muutokset"
+
+#: includes/settings.php:213
+msgid "After you change these settings or a location, the plugin clears pages with a map from common page cache plugins. If you still see an old map, clear the cache of your hosting or CDN."
+msgstr "Kun muutat näitä asetuksia tai sijaintia, lisäosa poistaa kartan sisältävät sivut yleisten välimuistilisäosien välimuistista. Jos näet edelleen vanhan kartan, tyhjennä palvelintilasi tai CDN:n välimuisti."
+
+#: includes/settings.php:233
+msgid "Post type"
+msgstr "Sisältötyyppi"
+
+#: includes/settings.php:241
+msgid "To change post types, select any parent and save first. You can then select a parent for hierarchical types."
+msgstr "Vaihda sisältötyyppiä valitsemalla ensin ”Kaikki yläsivut” ja tallentamalla muutokset. Hierarkkisille sisältötyypeille voit sen jälkeen valita yläsivun."
+
+#: includes/settings.php:249
+msgid "Place source"
+msgstr "Paikannimen lähde"
+
+#: includes/settings.php:251
+msgid "Place in the Map location box"
+msgstr "Kenttä ”Paikka” osiossa ”Sijainti kartalla”"
+
+#: includes/settings.php:252
+msgid "Existing custom field"
+msgstr "Olemassa oleva lisäkenttä"
+
+#: includes/settings.php:253
+msgid "First table in the content"
+msgstr "Sisällön ensimmäinen taulukko"
+
+#: includes/settings.php:257
+msgid "Custom field key"
+msgstr "Lisäkentän avain"
+
+#: includes/settings.php:259
+msgid "The selected value will be public. Only enter a protected key starting with an underscore if it contains a public place name."
+msgstr "Valittu arvo tulee julkiseksi. Anna alaviivalla alkava suojattu avain vain, jos kentässä on julkinen paikannimi."
+
+#: includes/settings.php:262
+msgid "Table row label for place"
+msgstr "Paikan riviotsikko"
+
+#: includes/settings.php:266
+msgid "Table row label for name (optional)"
+msgstr "Nimen riviotsikko (valinnainen)"
+
+#: includes/settings.php:268
+msgid "Use the label in the first cell and the value in the second. Capitalization and a final colon are ignored. The post title is used unless a table row supplies a name."
+msgstr "Kirjoita otsikko ensimmäiseen soluun ja arvo toiseen. Kirjainkokoa ja lopussa olevaa kaksoispistettä ei huomioida. Jos taulukon riveillä ei ole nimeä, käytetään artikkelin otsikkoa."
+
+#: includes/settings.php:305
+msgid "Parent (direct children only)"
+msgstr "Yläsivu (vain suorat alasivut)"
+
+#: includes/settings.php:307
+msgid "Any parent"
+msgstr "Kaikki yläsivut"
+
+#: includes/settings.php:314
+msgid "Find a parent by title"
+msgstr "Hae yläsivua otsikolla"
+
+#: includes/settings.php:316
+msgid "Search"
+msgstr "Hae"
+
+#: includes/settings.php:317
+msgid "Shows up to 50 matches and the saved parent. Searching reloads this page and discards unsaved changes."
+msgstr "Näyttää enintään 50 hakutulosta ja tallennetun yläsivun. Haku lataa sivun uudelleen, jolloin tallentamattomat muutokset menetetään."
+
+#. translators: %d: number of public locations.
+#: includes/settings.php:347
+#: assets/block.js:35
+#, js-format,php-format
+msgid "Locations on the map: %d"
+msgstr "Sijainteja kartalla: %d"
+
+#: includes/settings.php:352
+msgid "Posts without a location (up to 50)"
+msgstr "Artikkelit, joilla ei ole sijaintia (enintään 50)"
+
+#: includes/settings.php:372
+msgid "When you save a public location without manual coordinates, the site sends the place name from the selected source and any country restriction to the search service below. The service receives the site URL, plugin name and version, and the server IP address. Results are cached."
+msgstr "Kun tallennat julkisen sijainnin ilman käsin annettuja koordinaatteja, sivusto lähettää valitusta lähteestä saadun paikannimen ja mahdollisen maarajauksen alla olevaan hakupalveluun. Palvelu saa sivuston verkko-osoitteen, lisäosan nimen ja version sekä palvelimen IP-osoitteen. Tulokset tallennetaan välimuistiin."
+
+#: includes/settings.php:373
+msgid "The default service is Nominatim, operated by the OpenStreetMap Foundation. Check the terms and privacy policy of any replacement service before enabling it."
+msgstr "Oletuspalvelu on OpenStreetMap Foundation -säätiön ylläpitämä Nominatim. Tarkista mahdollisen korvaavan palvelun ehdot ja tietosuojaseloste ennen kuin otat sen käyttöön."
+
+#: includes/settings.php:374
+msgid "Nominatim usage policy"
+msgstr "Nominatim-palvelun käyttöehdot"
+
+#: includes/settings.php:375
+#: includes/tile-fields.php:108
+msgid "Privacy policy"
+msgstr "Tietosuojaseloste"
+
+#: includes/settings.php:379
+msgid "Search service URL"
+msgstr "Hakupalvelun verkko-osoite"
+
+#: includes/settings.php:383
+msgid "Country codes (optional)"
+msgstr "Maakoodit (valinnainen)"
+
+#: includes/settings.php:385
+msgid "Use two-letter ISO codes separated by commas, for example NL, BE."
+msgstr "Käytä kaksikirjaimisia ISO-koodeja ja erota ne pilkuilla, esimerkiksi NL, BE."
+
+#: includes/settings.php:388
+msgid "Place lookup"
+msgstr "Paikkahaku"
+
+#: includes/settings.php:390
+msgid "Enable geocoding and send place names to this service"
+msgstr "Ota geokoodaus käyttöön ja lähetä paikannimet tähän palveluun"
+
+#: includes/shortcode.php:29
+#: assets/block.js:16
+msgid "Height in pixels"
+msgstr "Korkeus pikseleinä"
+
+#: includes/shortcode.php:35
+#: assets/block.js:21
+msgid "Maximum initial zoom"
+msgstr "Suurin zoomaustaso ladattaessa"
+
+#: includes/shortcode.php:41
+#: assets/block.js:26
+msgid "Show location list"
+msgstr "Näytä sijaintiluettelo"
+
+#: includes/shortcode.php:44
+msgid "Yes"
+msgstr "Kyllä"
+
+#: includes/shortcode.php:45
+msgid "No"
+msgstr "Ei"
+
+#: includes/shortcode.php:118
+msgid "No locations to display."
+msgstr "Ei näytettäviä sijainteja."
+
+#: includes/shortcode.php:123
+msgid "Location map"
+msgstr "Sijaintikartta"
+
+#: includes/shortcode.php:127
+msgid "The map provider is unavailable."
+msgstr "Karttapalvelu ei ole käytettävissä."
+
+#: includes/shortcode.php:128
+msgid "Check map settings"
+msgstr "Tarkista kartta-asetukset"
+
+#: includes/shortcode.php:172
+msgid "Zoom in"
+msgstr "Lähennä"
+
+#: includes/shortcode.php:173
+msgid "Zoom out"
+msgstr "Loitonna"
+
+#: includes/shortcode.php:174
+msgid "Close popup"
+msgstr "Sulje ponnahdusikkuna"
+
+#: includes/shortcode.php:175
+msgid "Some map tiles could not load. You can still use the pins."
+msgstr "Joidenkin karttatiilien lataus epäonnistui. Voit silti käyttää karttamerkkejä."
+
+#: includes/shortcode.php:182
+msgid "Provider privacy policy"
+msgstr "Palveluntarjoajan tietosuojaseloste"
+
+#: includes/shortcode.php:186
+msgid "Remember my choice on this device for 6 months."
+msgstr "Muista valintani tällä laitteella 6 kuukautta."
+
+#: includes/shortcode.php:188
+msgid "Load map"
+msgstr "Lataa kartta"
+
+#: includes/shortcode.php:190
+msgid "Interactive map"
+msgstr "Vuorovaikutteinen kartta"
+
+#: includes/shortcode.php:192
+msgid "Use two fingers to move the map."
+msgstr "Siirrä karttaa kahdella sormella."
+
+#: includes/shortcode.php:194
+msgid "Turn off map"
+msgstr "Poista kartta käytöstä"
+
+#: includes/shortcode.php:196
+msgid "Enable JavaScript to use the interactive map. The locations are listed below."
+msgstr "Voit käyttää vuorovaikutteista karttaa ottamalla JavaScriptin käyttöön. Sijainnit on lueteltu alla."
+
+#: includes/tile-fields.php:17
+msgid "Complianz detected"
+msgstr "Complianz havaittu"
+
+#: includes/tile-fields.php:18
+msgid "WP Consent API detected"
+msgstr "WP Consent API havaittu"
+
+#: includes/tile-fields.php:19
+msgid "None"
+msgstr "Ei mitään"
+
+#: includes/tile-fields.php:22
+msgid "Allowed under the provider’s terms"
+msgstr "Palveluntarjoajan ehdot sallivat tämän"
+
+#: includes/tile-fields.php:23
+msgid "Not allowed under standard terms"
+msgstr "Vakioehdot eivät salli tätä"
+
+#: includes/tile-fields.php:24
+msgid "Check permission with the provider first"
+msgstr "Varmista lupa ensin palveluntarjoajalta"
+
+#: includes/tile-fields.php:30
+msgid "The saved tile provider is unavailable. Check the provider settings, required API key and permission to load tiles. The map cannot display tiles yet."
+msgstr "Tallennettu karttapalvelu ei ole käytettävissä. Tarkista palveluntarjoajan asetukset, vaadittu API-avain ja lupa ladata karttatiiliä. Karttatiiliä ei vielä voi näyttää."
+
+#: includes/tile-fields.php:36
+msgid "Tile provider"
+msgstr "Karttapalvelu"
+
+#: includes/tile-fields.php:42
+msgid "Testing requests one tile from the provider using the saved settings and any new key you enter. It sends your site address and server IP address. Testing does not save changes."
+msgstr "Testi pyytää palveluntarjoajalta yhden karttatiilen käyttäen tallennettuja asetuksia ja mahdollisesti antamaasi uutta avainta. Testi lähettää sivustosi osoitteen ja palvelimesi IP-osoitteen. Se ei tallenna muutoksia."
+
+#: includes/tile-fields.php:57
+msgid "Map style"
+msgstr "Kartan tyyli"
+
+#: includes/tile-fields.php:69
+msgid "Visitors see:"
+msgstr "Kävijät näkevät:"
+
+#: includes/tile-fields.php:75
+msgid "Checked on 13 December 2026. Providers can change this. This is an explanation, not legal advice."
+msgstr "Tarkistettu 13. joulukuuta 2026. Palveluntarjoajat voivat muuttaa näitä tietoja. Tämä on selitys, ei oikeudellinen neuvo."
+
+#. translators: %s: date on which the usage terms were checked.
+#: includes/tile-fields.php:79
+#, php-format
+msgid "(checked %s)"
+msgstr "(tarkistettu %s)"
+
+#. translators: 1: minimum zoom, 2: maximum zoom.
+#: includes/tile-fields.php:86
+#, php-format
+msgid "Zoom levels: %1$d to %2$d"
+msgstr "Zoomaustasot: %1$d–%2$d"
+
+#: includes/tile-fields.php:91
+msgid "Attribution:"
+msgstr "Lähdemerkintä:"
+
+#: includes/tile-fields.php:94
+msgid "The free plan also requires the provider’s logo."
+msgstr "Maksuton tilaus edellyttää myös palveluntarjoajan logon näyttämistä."
+
+#: includes/tile-fields.php:97
+msgid "Caching on your server:"
+msgstr "Välimuistin käyttö palvelimellasi:"
+
+#: includes/tile-fields.php:101
+msgid "I confirm that this provider’s terms allow this website to store and serve its tiles."
+msgstr "Vahvistan, että palveluntarjoajan ehtojen mukaan tämä sivusto saa tallentaa ja jakaa palveluntarjoajan karttatiiliä."
+
+#: includes/tile-fields.php:105
+msgid "Terms of use"
+msgstr "Käyttöehdot"
+
+#: includes/tile-fields.php:113
+msgid "Provider access"
+msgstr "Pääsy karttapalveluun"
+
+#: includes/tile-fields.php:116
+msgid "Connection"
+msgstr "Yhteys"
+
+#: includes/tile-fields.php:120
+msgid "Test the connection"
+msgstr "Testaa yhteyttä"
+
+#: includes/tile-fields.php:133
+msgid "Tile storage is not writable. Check the permissions and free space in the uploads directory. No new tiles can load."
+msgstr "Karttatiilien tallennustilaan ei voi kirjoittaa. Tarkista lataushakemiston käyttöoikeudet ja vapaa tila. Uusia karttatiiliä ei voi ladata."
+
+#: includes/tile-fields.php:136
+msgid "Loading and consent"
+msgstr "Lataaminen ja suostumus"
+
+#: includes/tile-fields.php:139
+msgid "How tiles load"
+msgstr "Karttatiilien lataustapa"
+
+#: includes/tile-fields.php:141
+msgid "Direct from the provider"
+msgstr "Suoraan palveluntarjoajalta"
+
+#: includes/tile-fields.php:142
+msgid "Through this website"
+msgstr "Tämän sivuston kautta"
+
+#: includes/tile-fields.php:146
+msgid "Remember choice"
+msgstr "Muista valinta"
+
+#: includes/tile-fields.php:148
+msgid "Let visitors remember their choice for direct loading"
+msgstr "Anna kävijöiden tallentaa suoraa latausta koskeva valintansa"
+
+#: includes/tile-fields.php:149
+msgid "Off by default. If you turn this on, visitors can tick a box to keep their choice. The plugin then stores the provider and an expiry date in the visitor’s browser. This storage may itself require consent or an entry in your cookie policy."
+msgstr "Oletuksena pois käytöstä. Jos otat tämän käyttöön, kävijät voivat tallentaa valintansa merkitsemällä valintaruudun. Lisäosa tallentaa silloin palveluntarjoajan ja vanhenemispäivän kävijän selaimeen. Jo tämä tallentaminen voi edellyttää suostumusta tai mainintaa evästekäytännössäsi."
+
+#: includes/tile-fields.php:153
+msgid "Consent integration"
+msgstr "Yhteys suostumuksen hallintaan"
+
+#. translators: %s: consent category, marketing by default.
+#: includes/tile-fields.php:159
+#, php-format
+msgid "If Complianz or a plugin that supports the WP Consent API is active, maps load after the visitor accepts the %s category and stop after the visitor withdraws it. Without such a plugin, visitors use the button on the map."
+msgstr "Jos Complianz tai WP Consent API -rajapintaa tukeva lisäosa on käytössä, kartat ladataan, kun kävijä hyväksyy luokan ”%s”. Lataus keskeytyy, kun kävijä peruuttaa suostumuksensa. Ilman tällaista lisäosaa kävijät käyttävät kartan painiketta."
+
+#: includes/tile-fields.php:165
+msgid "Automatic loading"
+msgstr "Automaattinen lataus"
+
+#: includes/tile-fields.php:167
+msgid "Load maps without a click only when tiles come through this website."
+msgstr "Lataa kartat ilman napsautusta vain, kun karttatiilet haetaan tämän sivuston kautta."
+
+#: includes/tile-fields.php:169
+msgid "Loading tiles through this website uses disk space. OpenStreetMap discourages this and can block access without notice. The chosen provider’s terms apply."
+msgstr "Karttatiilien lataaminen tämän sivuston kautta vie levytilaa. OpenStreetMap ei suosittele tätä ja voi estää käytön ilman ennakkoilmoitusta. Valitun palveluntarjoajan ehdot ovat voimassa."
+
+#: includes/tile-fields.php:170
+msgid "The provider receives the server IP address, site address and contact email. The visitor’s IP address stays with this website."
+msgstr "Palveluntarjoaja saa palvelimen IP-osoitteen, sivuston osoitteen ja yhteydenottoihin tarkoitetun sähköpostiosoitteen. Kävijän IP-osoite jää tälle sivustolle."
+
+#: includes/tile-fields.php:175
+msgid "Contact email (required when loading through this website, sent to the provider)"
+msgstr "Sähköpostiosoite yhteydenottoja varten (pakollinen ladattaessa tämän sivuston kautta, lähetetään palveluntarjoajalle)"
+
+#: includes/tile-fields.php:179
+msgid "Tile storage limit in MB (10 to 2048)"
+msgstr "Karttatiilien tallennustilan enimmäismäärä megatavuina (10–2048)"
+
+#: includes/tile-fields.php:183
+msgid "Storage used:"
+msgstr "Käytetty tila:"
+
+#: includes/tile-fields.php:185
+msgid "Unavailable"
+msgstr "Ei käytettävissä"
+
+#: includes/tile-fields.php:190
+msgid "Clear tile storage"
+msgstr "Tyhjennä karttatiilien tallennustila"
+
+#: includes/tile-fields.php:206
+msgid "Access denied."
+msgstr "Pääsy evätty."
+
+#: includes/tile-fields.php:209
+msgid "Could not clear tile storage. Check the uploads directory permissions."
+msgstr "Karttatiilien tallennustilan tyhjennys epäonnistui. Tarkista lataushakemiston käyttöoikeudet."
+
+#: includes/tile-fields.php:223
+msgid "HTTPS tile URL with {z}, {x} and {y} (required)"
+msgstr "Karttatiilien HTTPS-osoite, jossa ovat mukana {z}, {x} ja {y} (pakollinen)"
+
+#: includes/tile-fields.php:225
+msgid "Use a public URL on port 443 without a secret key. Save the template before testing."
+msgstr "Käytä julkista osoitetta portissa 443 ilman salaista avainta. Tallenna osoitemalli ennen testausta."
+
+#: includes/tile-fields.php:228
+msgid "Attribution (required, text and HTTPS links only)"
+msgstr "Lähdemerkintä (pakollinen, vain tekstiä ja HTTPS-linkkejä)"
+
+#: includes/tile-fields.php:232
+msgid "Maximum zoom (0 to 30)"
+msgstr "Suurin zoomaustaso (0–30)"
+
+#: includes/tile-fields.php:236
+msgid "Terms URL (optional)"
+msgstr "Käyttöehtojen verkko-osoite (valinnainen)"
+
+#: includes/tile-fields.php:240
+msgid "Privacy policy URL (required for direct loading)"
+msgstr "Tietosuojaselosteen verkko-osoite (pakollinen suorassa latauksessa)"
+
+#: includes/tile-fields.php:255
+msgid "No API key required."
+msgstr "API-avainta ei tarvita."
+
+#: includes/tile-fields.php:257
+msgid "The API key is configured in wp-config.php."
+msgstr "API-avain on määritetty tiedostossa wp-config.php."
+
+#: includes/tile-fields.php:260
+msgid "An API key identifies your account to the provider. Visitors can see it when tiles load directly. Restrict it to your domain where possible."
+msgstr "Palveluntarjoaja tunnistaa tilisi API-avaimesta. Kävijät voivat nähdä avaimen, kun karttatiilet ladataan suoraan. Rajaa sen käyttö omaan verkkotunnukseesi, jos mahdollista."
+
+#: includes/tile-fields.php:266
+msgid "Open provider dashboard"
+msgstr "Avaa palveluntarjoajan ohjausnäkymä"
+
+#: includes/tile-fields.php:268
+msgid "Get an API key"
+msgstr "Hanki API-avain"
+
+#: includes/tile-fields.php:276
+msgid "Register your domain"
+msgstr "Rekisteröi verkkotunnuksesi"
+
+#: includes/tile-fields.php:283
+msgid "This provider has no documented domain restriction steps."
+msgstr "Palveluntarjoaja ei ole antanut ohjeita käytön rajaamiseen verkkotunnuksen perusteella."
+
+#: includes/tile-fields.php:291
+msgid "API key (required)"
+msgstr "API-avain (pakollinen)"
+
+#: includes/tile-fields.php:294
+msgid "Leave blank to keep the saved key ending in"
+msgstr "Jätä kenttä tyhjäksi, jos haluat säilyttää tallennetun avaimen, jonka lopussa on"
+
+#: includes/tile-fields.php:295
+msgid "Remove saved key"
+msgstr "Poista tallennettu avain"
+
+#: includes/tile-fields.php:298
+msgid "To override the saved key, define this constant in wp-config.php:"
+msgstr "Voit ohittaa tallennetun avaimen määrittämällä tiedostossa wp-config.php tämän vakion:"
+
+#: includes/tile-route.php:132
+msgid "Tile access denied."
+msgstr "Pääsy karttatiileen evätty."
+
+#: includes/tile-route.php:335
+msgid "The provider could not supply a cacheable tile."
+msgstr "Palveluntarjoaja ei pystynyt toimittamaan välimuistiin tallennettavaa karttatiiltä."
+
+#: includes/tile-settings.php:37
+msgid "Map tiles"
+msgstr "Karttatiilet"
+
+#. translators: %s: tile provider name.
+#: includes/tile-settings.php:106
+#, php-format
+msgid "%s: Invalid API key. Use 8 to 256 letters, digits or . _ ~ - without spaces. The previous key was kept."
+msgstr "%s: API-avain ei kelpaa. Käytä 8–256 merkkiä ilman välilyöntejä. Vain kirjaimet, numerot ja merkit ”. _ ~ -” sallitaan. Aiempi avain säilytettiin."
+
+#: includes/tile-settings.php:168
+msgid "Select a listed tile provider. The previous selection was kept."
+msgstr "Valitse karttapalvelu luettelosta. Aiempi valinta säilytettiin."
+
+#: includes/tile-settings.php:173
+msgid "Enter a public HTTPS template on port 443 with {z}, {x} and {y}, attribution and a maximum zoom from 0 to 30. Optional links must use HTTPS. The previous settings were kept."
+msgstr "Anna julkinen HTTPS-osoitemalli, jossa on portti 443 ja tunnisteet {z}, {x} ja {y}. Anna myös lähdemerkintä ja suurin zoomaustaso väliltä 0–30. Valinnaisten linkkien on käytettävä HTTPS-yhteyttä. Aiemmat asetukset säilytettiin."
+
+#: includes/tile-settings.php:205
+msgid "To load tiles through this website, choose a provider that permits it, confirm permission if requested and enter a valid contact email. The previous settings were kept."
+msgstr "Jos haluat ladata karttatiilet tämän sivuston kautta, valitse sen salliva palveluntarjoaja. Vahvista lupa pyydettäessä ja anna kelvollinen sähköpostiosoite yhteydenottoja varten. Aiemmat asetukset säilytettiin."
+
+#: includes/tile-settings.php:209
+msgid "Enter the provider’s HTTPS privacy policy URL for direct loading. The previous settings were kept."
+msgstr "Anna suoraa latausta varten palveluntarjoajan tietosuojaselosteen HTTPS-osoite. Aiemmat asetukset säilytettiin."
+
+#: includes/tile-settings.php:309
+msgid "Could not clean up stored tiles. Check the uploads directory permissions and clear tile storage."
+msgstr "Tallennettujen karttatiilien siivous epäonnistui. Tarkista lataushakemiston käyttöoikeudet ja tyhjennä karttatiilien tallennustila."
+
+#: includes/tile-storage.php:96
+msgid "Tile request limit reached. Try again later."
+msgstr "Karttatiilipyyntöjen enimmäismäärä on saavutettu. Yritä myöhemmin uudelleen."
+
+#: includes/tile-storage.php:379
+msgid "Tile storage is temporarily unavailable."
+msgstr "Karttatiilien tallennustila on tilapäisesti poissa käytöstä."
+
+#: uninstall.php:66
+msgid "Could not clear all map tiles. Check upload permissions on each site and retry removal."
+msgstr "Kaikkia karttatiiliä ei voitu poistaa. Tarkista jokaisen sivuston latausoikeudet ja yritä poistaa lisäosa uudelleen."
+
+#: assets/block.js:37
+msgid "Map settings"
+msgstr "Kartta-asetukset"
+
+#: assets/editor.js:57
+msgid "Could not refresh the map location. Reload the editor."
+msgstr "Sijainnin päivitys kartalla epäonnistui. Lataa editori uudelleen."
+
+#: assets/settings.js:58
+msgid "Connection test failed. Reload the page and try again."
+msgstr "Yhteystesti epäonnistui. Lataa sivu uudelleen ja yritä uudestaan."
+
+#: block.json
+msgctxt "block title"
+msgid "atQuest Location Map"
+msgstr "atQuest Location Map"

@@ -1,0 +1,16 @@
+{
+	"apiVersion": 3,
+	"version": "1.1.0",
+	"name": "atquest/location-map",
+	"title": "atQuest Location Map",
+	"category": "widgets",
+	"icon": "location-alt",
+	"textdomain": "atquest-location-map",
+	"attributes": {
+		"height": { "type": "integer", "default": 600 },
+		"zoom": { "type": "integer", "default": 9 },
+		"list": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false },
+	"editorScript": "atquest-location-map-block"
+}

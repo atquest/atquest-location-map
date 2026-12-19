@@ -1,0 +1,116 @@
+.atquest-location-map-canvas {
+	position: relative;
+	width: 100%;
+	z-index: 0;
+}
+
+.atquest-location-map-hint {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+	background: rgba(0, 0, 0, 0.55);
+	color: #fff;
+	font-size: 18px;
+	text-align: center;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.2s;
+	z-index: 1000;
+}
+
+.atquest-location-map-hint.atquest-location-map-visible {
+	opacity: 1;
+}
+
+.atquest-location-map-popup p {
+	margin: 0 0 8px;
+}
+
+.atquest-location-map-popup p:last-child {
+	margin-bottom: 0;
+}
+
+.atquest-location-map-container [hidden] {
+	display: none !important;
+}
+
+.atquest-location-map-prompt {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: #f1f5f8;
+	border: 1px solid #708293;
+	padding: 2rem 1rem;
+	text-align: center;
+	color: #14283b;
+}
+
+.atquest-location-map-prompt p {
+	max-width: 52ch;
+	margin: 0 auto 1rem;
+}
+
+.atquest-location-map-prompt button {
+	background: #124571;
+	color: white;
+	border: 0;
+	padding: .8em 1.4em;
+	font: inherit;
+	cursor: pointer;
+}
+
+.atquest-location-map-prompt a,
+.atquest-location-map-canvas a {
+	color: #084576;
+	text-decoration: underline;
+}
+
+.atquest-location-map-container :focus-visible {
+	outline: 3px solid #003863;
+	outline-offset: 2px;
+	box-shadow: 0 0 0 6px white;
+}
+
+.atquest-location-map-canvas .leaflet-control-attribution,
+.atquest-location-map-canvas .atquest-location-map-logo {
+	background: white;
+	overflow-wrap: anywhere;
+}
+
+.atquest-location-map-canvas .leaflet-bottom {
+	max-width: 100%;
+}
+
+.atquest-location-map-logo img {
+	display: block;
+	width: 100px;
+}
+
+.atquest-location-map-canvas:has(.atquest-location-map-logo) .leaflet-bottom.leaflet-right {
+	max-width: calc(100% - 120px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.atquest-location-map-canvas * {
+		transition: none !important;
+		animation: none !important;
+	}
+}
+
+.atquest-location-map-prompt label {
+	margin-bottom: 1rem;
+}
+
+.atquest-location-map-canvas .leaflet-control-zoom a {
+	text-decoration: none;
+}
+
+.atquest-location-map-popup {
+	padding: 6px;
+	overflow-wrap: anywhere;
+}

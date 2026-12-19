@@ -1,0 +1,897 @@
+# Copyright (C) 2026 atQuest
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T12:03:20+00:00\n"
+"Project-Id-Version: atQuest Location Map 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/atquest-location-map\n"
+"X-Domain: atquest-location-map\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: atquest-location-map.php:3
+#: includes/privacy.php:77
+#: includes/settings.php:20
+#: includes/settings.php:21
+#: includes/shortcode.php:24
+#: assets/block.js:11
+msgid "atQuest Location Map"
+msgstr ""
+
+#. Description of the plugin
+#: atquest-location-map.php:4
+msgid "Show published locations on a map with a location list and click-to-load tiles."
+msgstr ""
+
+#. Author of the plugin
+#: atquest-location-map.php:8
+msgid "atQuest"
+msgstr ""
+
+#: includes/connection.php:19
+msgid "Access denied. Reload the settings page and try again."
+msgstr ""
+
+#: includes/connection.php:33
+msgid "The API key is invalid. Check the characters and length."
+msgstr ""
+
+#: includes/connection.php:51
+msgid "The API key is missing or invalid. Enter a valid key and try again."
+msgstr ""
+
+#: includes/connection.php:53
+msgid "Save a valid tile provider before testing."
+msgstr ""
+
+#: includes/connection.php:84
+msgid "Could not reach the tile provider. Check the connection and try again."
+msgstr ""
+
+#: includes/connection.php:90
+msgid "Connection successful. The provider returned an image."
+msgstr ""
+
+#: includes/connection.php:94
+msgid "The provider refused the request. Check the API key and domain restrictions."
+msgstr ""
+
+#: includes/connection.php:95
+msgid "The provider refused the request. Check your domain registration."
+msgstr ""
+
+#: includes/connection.php:96
+msgid "The provider refused the tile request. Check the URL and provider terms."
+msgstr ""
+
+#: includes/connection.php:100
+msgid "Too many requests. Wait before testing again."
+msgstr ""
+
+#: includes/connection.php:102
+msgid "Unexpected response. The provider did not return a tile image."
+msgstr ""
+
+#. translators: %d: post ID when both title and place are empty.
+#: includes/data.php:206
+#, php-format
+msgid "Location %d"
+msgstr ""
+
+#: includes/editor.php:31
+msgid "Map location"
+msgstr ""
+
+#: includes/editor.php:43
+msgid "Invalid coordinates. Enter latitude from -90 to 90 and longitude from -180 to 180. The previous location is unchanged."
+msgstr ""
+
+#: includes/editor.php:75
+msgid "This post has no map location yet."
+msgstr ""
+
+#: includes/editor.php:79
+msgid "Manual location"
+msgstr ""
+
+#: includes/editor.php:79
+msgid "Location from place name"
+msgstr ""
+
+#: includes/editor.php:116
+#: includes/editor.php:119
+msgid "Place"
+msgstr ""
+
+#: includes/editor.php:128
+msgid "View on OpenStreetMap"
+msgstr ""
+
+#: includes/editor.php:131
+msgid "Latitude, longitude"
+msgstr ""
+
+#: includes/editor.php:134
+msgid "Example: 12.34, -56.78 or 12,34; -56,78. Clear the field to remove the override and use the place name if geocoding is enabled."
+msgstr ""
+
+#: includes/editor.php:295
+msgid "No location found. Check the place name or enter coordinates."
+msgstr ""
+
+#: includes/geocode.php:37
+msgid "The search service is busy. Save again later to look up this place."
+msgstr ""
+
+#: includes/geocode.php:81
+msgid "The search service did not return a valid response. Try again later."
+msgstr ""
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:32
+#, php-format
+msgid "Your browser requests map tiles only from this website. The website obtains them from %s."
+msgstr ""
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:35
+#, php-format
+msgid "Loading this map sends your IP address and this website’s address to %s."
+msgstr ""
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:38
+#, php-format
+msgid "%s may place a cookie."
+msgstr ""
+
+#: includes/privacy.php:96
+msgid "This is a suggested text based on your current map settings. Check whether it matches your website. It is not legal advice."
+msgstr ""
+
+#. translators: %s: host of the configured place search service.
+#: includes/privacy.php:99
+#, php-format
+msgid "The plugin sends the place names of your locations to %s when an editor saves a page. Visitors’ data is not sent. If a place name relates to a person, mention this in your privacy policy."
+msgstr ""
+
+#. translators: %1$s: tile provider name.
+#: includes/privacy.php:105
+#, php-format
+msgid "Our website shows a map with data from %1$s. Your browser requests the map from our website. Our server obtains the map from %1$s and stores a copy. %1$s does not receive your IP address from us. Our server processes your IP address, as it does for every visit."
+msgstr ""
+
+#: includes/privacy.php:106
+msgid "“Turn off map” below a map turns off that map on the page you are viewing. It does not affect other pages."
+msgstr ""
+
+#. translators: 1: tile provider name, 2: provider privacy policy URL.
+#: includes/privacy.php:109
+#, php-format
+msgid "Our website shows a map from %1$s. The map loads only after you choose to load it or accept it in our consent banner. Your browser then contacts %1$s directly. %1$s receives your IP address, the address of our website, technical browser data and the map area you view. Read the privacy policy of %1$s: %2$s."
+msgstr ""
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:112
+#, php-format
+msgid "%s may place a cookie named _cfuvid. It expires when you close your browser."
+msgstr ""
+
+#: includes/privacy.php:115
+msgid "If you ask us to remember your choice, we store the name of the map provider and an expiry date in your browser for up to 6 months."
+msgstr ""
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:118
+#, php-format
+msgid "“Turn off map” below a map turns off that map on the page you are viewing and deletes a remembered choice. If you accepted the map in our consent banner, withdraw your consent there. Until you do, the map loads again on the next page that shows it. Data already sent to %s is covered by its own privacy policy."
+msgstr ""
+
+#: includes/provider-validation.php:119
+msgid "Use a public HTTPS service on port 443."
+msgstr ""
+
+#: includes/providers.php:16
+msgid "Default"
+msgstr ""
+
+#: includes/providers.php:35
+msgid "Provider: OpenStreetMap Foundation, United Kingdom. According to its privacy policy it receives the IP address and referring website and uses a global network of cache servers. We measured no cookies."
+msgstr ""
+
+#: includes/providers.php:36
+msgid "Free, without a service guarantee. OpenStreetMap discourages server caching and requires compliance with its tile usage policy."
+msgstr ""
+
+#: includes/providers.php:42
+msgid "PDOK BRT (Netherlands only)"
+msgstr ""
+
+#: includes/providers.php:45
+msgid "Standard"
+msgstr ""
+
+#: includes/providers.php:46
+msgid "Gray"
+msgstr ""
+
+#: includes/providers.php:47
+msgid "Pastel"
+msgstr ""
+
+#: includes/providers.php:48
+msgid "Water"
+msgstr ""
+
+#: includes/providers.php:54
+msgid "Provider: Kadaster, the Netherlands. According to its privacy policy it records IP addresses and any referring website. The location of its servers is not stated. We measured no cookies."
+msgstr ""
+
+#: includes/providers.php:55
+msgid "Free for commercial and personal use under CC BY 4.0. No server caching restriction was found."
+msgstr ""
+
+#: includes/providers.php:64
+msgid "Streets v4"
+msgstr ""
+
+#: includes/providers.php:65
+msgid "Base v4"
+msgstr ""
+
+#: includes/providers.php:72
+msgid "Open API keys and select New key."
+msgstr ""
+
+#: includes/providers.php:73
+msgid "Set the domain restrictions below."
+msgstr ""
+
+#: includes/providers.php:74
+msgid "Save and copy the key."
+msgstr ""
+
+#: includes/providers.php:77
+msgid "Find Allowed HTTP origins in the key settings."
+msgstr ""
+
+#: includes/providers.php:78
+msgid "Enter one domain per line. Use example.org for the main domain and *.example.org for its subdomains."
+msgstr ""
+
+#: includes/providers.php:82
+msgid "Provider: MapTiler, Switzerland. According to its documentation it uses a worldwide network and keeps security data for up to 2 months. We measured one session cookie, _cfuvid, without a valid key."
+msgstr ""
+
+#: includes/providers.php:83
+msgid "100,000 requests per month for non-commercial use only. Server caching requires a separate agreement."
+msgstr ""
+
+#: includes/providers.php:91
+msgid "Alidade Smooth"
+msgstr ""
+
+#: includes/providers.php:92
+msgid "Alidade Smooth Dark"
+msgstr ""
+
+#: includes/providers.php:99
+#: includes/providers.php:122
+msgid "Open the dashboard."
+msgstr ""
+
+#: includes/providers.php:100
+msgid "Choose Manage Properties and select your website."
+msgstr ""
+
+#: includes/providers.php:101
+msgid "Add your domain under Authentication Configuration."
+msgstr ""
+
+#: includes/providers.php:104
+msgid "Provider: Stadia Maps, United States. This plugin uses its EU address. According to its documentation that traffic is processed in Frankfurt and Paris, and its map addresses use no cookies. We measured no cookies."
+msgstr ""
+
+#: includes/providers.php:105
+msgid "200,000 credits per month for non-commercial use only."
+msgstr ""
+
+#: includes/providers.php:113
+msgid "Cycle"
+msgstr ""
+
+#: includes/providers.php:114
+msgid "Transport"
+msgstr ""
+
+#: includes/providers.php:121
+msgid "Register or sign in."
+msgstr ""
+
+#: includes/providers.php:123
+msgid "Copy the API key."
+msgstr ""
+
+#. translators: 1: linked map provider, 2: linked data provider.
+#: includes/providers.php:127
+#, php-format
+msgid "Maps © %1$s, Data %2$s"
+msgstr ""
+
+#: includes/providers.php:131
+msgid "Provider: Thunderforest, United Kingdom. According to its data processing agreement it processes data in Germany and the United States and keeps IP logs for 45 days. We measured no cookies without a valid key."
+msgstr ""
+
+#: includes/providers.php:132
+msgid "150,000 tiles per month. Commercial use on the free plan is unconfirmed."
+msgstr ""
+
+#: includes/providers.php:137
+msgid "Custom"
+msgstr ""
+
+#: includes/providers.php:140
+msgid "You chose this provider yourself. Check its privacy policy for the data it receives, its cookies and the countries involved."
+msgstr ""
+
+#: includes/providers.php:141
+msgid "Check usage limits and permissions with your provider."
+msgstr ""
+
+#: includes/settings.php:50
+msgid "Locations"
+msgstr ""
+
+#: includes/settings.php:56
+msgid "Geocoding"
+msgstr ""
+
+#: includes/settings.php:105
+msgid "Choose a public post type and a place source."
+msgstr ""
+
+#: includes/settings.php:109
+msgid "Choose a published parent of this type or select Any parent."
+msgstr ""
+
+#: includes/settings.php:111
+msgid "Enter a metadata key of up to 255 letters, digits, underscores, dots or hyphens."
+msgstr ""
+
+#: includes/settings.php:113
+msgid "Only an administrator can select a protected field."
+msgstr ""
+
+#: includes/settings.php:115
+msgid "Enter the row label for the place in the first table."
+msgstr ""
+
+#: includes/settings.php:180
+msgid "Enter comma-separated ISO two-letter country codes. Geocoding has been disabled."
+msgstr ""
+
+#: includes/settings.php:181
+msgid "Enter a public HTTPS search URL on port 443 without credentials, parameters or a fragment. Geocoding has been disabled."
+msgstr ""
+
+#: includes/settings.php:209
+msgid "Save Changes"
+msgstr ""
+
+#: includes/settings.php:213
+msgid "After you change these settings or a location, the plugin clears pages with a map from common page cache plugins. If you still see an old map, clear the cache of your hosting or CDN."
+msgstr ""
+
+#: includes/settings.php:233
+msgid "Post type"
+msgstr ""
+
+#: includes/settings.php:241
+msgid "To change post types, select any parent and save first. You can then select a parent for hierarchical types."
+msgstr ""
+
+#: includes/settings.php:249
+msgid "Place source"
+msgstr ""
+
+#: includes/settings.php:251
+msgid "Place in the Map location box"
+msgstr ""
+
+#: includes/settings.php:252
+msgid "Existing custom field"
+msgstr ""
+
+#: includes/settings.php:253
+msgid "First table in the content"
+msgstr ""
+
+#: includes/settings.php:257
+msgid "Custom field key"
+msgstr ""
+
+#: includes/settings.php:259
+msgid "The selected value will be public. Only enter a protected key starting with an underscore if it contains a public place name."
+msgstr ""
+
+#: includes/settings.php:262
+msgid "Table row label for place"
+msgstr ""
+
+#: includes/settings.php:266
+msgid "Table row label for name (optional)"
+msgstr ""
+
+#: includes/settings.php:268
+msgid "Use the label in the first cell and the value in the second. Capitalization and a final colon are ignored. The post title is used unless a table row supplies a name."
+msgstr ""
+
+#: includes/settings.php:305
+msgid "Parent (direct children only)"
+msgstr ""
+
+#: includes/settings.php:307
+msgid "Any parent"
+msgstr ""
+
+#: includes/settings.php:314
+msgid "Find a parent by title"
+msgstr ""
+
+#: includes/settings.php:316
+msgid "Search"
+msgstr ""
+
+#: includes/settings.php:317
+msgid "Shows up to 50 matches and the saved parent. Searching reloads this page and discards unsaved changes."
+msgstr ""
+
+#. translators: %d: number of public locations.
+#: includes/settings.php:347
+#: assets/block.js:35
+#, js-format,php-format
+msgid "Locations on the map: %d"
+msgstr ""
+
+#: includes/settings.php:352
+msgid "Posts without a location (up to 50)"
+msgstr ""
+
+#: includes/settings.php:372
+msgid "When you save a public location without manual coordinates, the site sends the place name from the selected source and any country restriction to the search service below. The service receives the site URL, plugin name and version, and the server IP address. Results are cached."
+msgstr ""
+
+#: includes/settings.php:373
+msgid "The default service is Nominatim, operated by the OpenStreetMap Foundation. Check the terms and privacy policy of any replacement service before enabling it."
+msgstr ""
+
+#: includes/settings.php:374
+msgid "Nominatim usage policy"
+msgstr ""
+
+#: includes/settings.php:375
+#: includes/tile-fields.php:108
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/settings.php:379
+msgid "Search service URL"
+msgstr ""
+
+#: includes/settings.php:383
+msgid "Country codes (optional)"
+msgstr ""
+
+#: includes/settings.php:385
+msgid "Use two-letter ISO codes separated by commas, for example NL, BE."
+msgstr ""
+
+#: includes/settings.php:388
+msgid "Place lookup"
+msgstr ""
+
+#: includes/settings.php:390
+msgid "Enable geocoding and send place names to this service"
+msgstr ""
+
+#: includes/shortcode.php:29
+#: assets/block.js:16
+msgid "Height in pixels"
+msgstr ""
+
+#: includes/shortcode.php:35
+#: assets/block.js:21
+msgid "Maximum initial zoom"
+msgstr ""
+
+#: includes/shortcode.php:41
+#: assets/block.js:26
+msgid "Show location list"
+msgstr ""
+
+#: includes/shortcode.php:44
+msgid "Yes"
+msgstr ""
+
+#: includes/shortcode.php:45
+msgid "No"
+msgstr ""
+
+#: includes/shortcode.php:118
+msgid "No locations to display."
+msgstr ""
+
+#: includes/shortcode.php:123
+msgid "Location map"
+msgstr ""
+
+#: includes/shortcode.php:127
+msgid "The map provider is unavailable."
+msgstr ""
+
+#: includes/shortcode.php:128
+msgid "Check map settings"
+msgstr ""
+
+#: includes/shortcode.php:172
+msgid "Zoom in"
+msgstr ""
+
+#: includes/shortcode.php:173
+msgid "Zoom out"
+msgstr ""
+
+#: includes/shortcode.php:174
+msgid "Close popup"
+msgstr ""
+
+#: includes/shortcode.php:175
+msgid "Some map tiles could not load. You can still use the pins."
+msgstr ""
+
+#: includes/shortcode.php:182
+msgid "Provider privacy policy"
+msgstr ""
+
+#: includes/shortcode.php:186
+msgid "Remember my choice on this device for 6 months."
+msgstr ""
+
+#: includes/shortcode.php:188
+msgid "Load map"
+msgstr ""
+
+#: includes/shortcode.php:190
+msgid "Interactive map"
+msgstr ""
+
+#: includes/shortcode.php:192
+msgid "Use two fingers to move the map."
+msgstr ""
+
+#: includes/shortcode.php:194
+msgid "Turn off map"
+msgstr ""
+
+#: includes/shortcode.php:196
+msgid "Enable JavaScript to use the interactive map. The locations are listed below."
+msgstr ""
+
+#: includes/tile-fields.php:17
+msgid "Complianz detected"
+msgstr ""
+
+#: includes/tile-fields.php:18
+msgid "WP Consent API detected"
+msgstr ""
+
+#: includes/tile-fields.php:19
+msgid "None"
+msgstr ""
+
+#: includes/tile-fields.php:22
+msgid "Allowed under the provider’s terms"
+msgstr ""
+
+#: includes/tile-fields.php:23
+msgid "Not allowed under standard terms"
+msgstr ""
+
+#: includes/tile-fields.php:24
+msgid "Check permission with the provider first"
+msgstr ""
+
+#: includes/tile-fields.php:30
+msgid "The saved tile provider is unavailable. Check the provider settings, required API key and permission to load tiles. The map cannot display tiles yet."
+msgstr ""
+
+#: includes/tile-fields.php:36
+msgid "Tile provider"
+msgstr ""
+
+#: includes/tile-fields.php:42
+msgid "Testing requests one tile from the provider using the saved settings and any new key you enter. It sends your site address and server IP address. Testing does not save changes."
+msgstr ""
+
+#: includes/tile-fields.php:57
+msgid "Map style"
+msgstr ""
+
+#: includes/tile-fields.php:69
+msgid "Visitors see:"
+msgstr ""
+
+#: includes/tile-fields.php:75
+msgid "Checked on 13 December 2026. Providers can change this. This is an explanation, not legal advice."
+msgstr ""
+
+#. translators: %s: date on which the usage terms were checked.
+#: includes/tile-fields.php:79
+#, php-format
+msgid "(checked %s)"
+msgstr ""
+
+#. translators: 1: minimum zoom, 2: maximum zoom.
+#: includes/tile-fields.php:86
+#, php-format
+msgid "Zoom levels: %1$d to %2$d"
+msgstr ""
+
+#: includes/tile-fields.php:91
+msgid "Attribution:"
+msgstr ""
+
+#: includes/tile-fields.php:94
+msgid "The free plan also requires the provider’s logo."
+msgstr ""
+
+#: includes/tile-fields.php:97
+msgid "Caching on your server:"
+msgstr ""
+
+#: includes/tile-fields.php:101
+msgid "I confirm that this provider’s terms allow this website to store and serve its tiles."
+msgstr ""
+
+#: includes/tile-fields.php:105
+msgid "Terms of use"
+msgstr ""
+
+#: includes/tile-fields.php:113
+msgid "Provider access"
+msgstr ""
+
+#: includes/tile-fields.php:116
+msgid "Connection"
+msgstr ""
+
+#: includes/tile-fields.php:120
+msgid "Test the connection"
+msgstr ""
+
+#: includes/tile-fields.php:133
+msgid "Tile storage is not writable. Check the permissions and free space in the uploads directory. No new tiles can load."
+msgstr ""
+
+#: includes/tile-fields.php:136
+msgid "Loading and consent"
+msgstr ""
+
+#: includes/tile-fields.php:139
+msgid "How tiles load"
+msgstr ""
+
+#: includes/tile-fields.php:141
+msgid "Direct from the provider"
+msgstr ""
+
+#: includes/tile-fields.php:142
+msgid "Through this website"
+msgstr ""
+
+#: includes/tile-fields.php:146
+msgid "Remember choice"
+msgstr ""
+
+#: includes/tile-fields.php:148
+msgid "Let visitors remember their choice for direct loading"
+msgstr ""
+
+#: includes/tile-fields.php:149
+msgid "Off by default. If you turn this on, visitors can tick a box to keep their choice. The plugin then stores the provider and an expiry date in the visitor’s browser. This storage may itself require consent or an entry in your cookie policy."
+msgstr ""
+
+#: includes/tile-fields.php:153
+msgid "Consent integration"
+msgstr ""
+
+#. translators: %s: consent category, marketing by default.
+#: includes/tile-fields.php:159
+#, php-format
+msgid "If Complianz or a plugin that supports the WP Consent API is active, maps load after the visitor accepts the %s category and stop after the visitor withdraws it. Without such a plugin, visitors use the button on the map."
+msgstr ""
+
+#: includes/tile-fields.php:165
+msgid "Automatic loading"
+msgstr ""
+
+#: includes/tile-fields.php:167
+msgid "Load maps without a click only when tiles come through this website."
+msgstr ""
+
+#: includes/tile-fields.php:169
+msgid "Loading tiles through this website uses disk space. OpenStreetMap discourages this and can block access without notice. The chosen provider’s terms apply."
+msgstr ""
+
+#: includes/tile-fields.php:170
+msgid "The provider receives the server IP address, site address and contact email. The visitor’s IP address stays with this website."
+msgstr ""
+
+#: includes/tile-fields.php:175
+msgid "Contact email (required when loading through this website, sent to the provider)"
+msgstr ""
+
+#: includes/tile-fields.php:179
+msgid "Tile storage limit in MB (10 to 2048)"
+msgstr ""
+
+#: includes/tile-fields.php:183
+msgid "Storage used:"
+msgstr ""
+
+#: includes/tile-fields.php:185
+msgid "Unavailable"
+msgstr ""
+
+#: includes/tile-fields.php:190
+msgid "Clear tile storage"
+msgstr ""
+
+#: includes/tile-fields.php:206
+msgid "Access denied."
+msgstr ""
+
+#: includes/tile-fields.php:209
+msgid "Could not clear tile storage. Check the uploads directory permissions."
+msgstr ""
+
+#: includes/tile-fields.php:223
+msgid "HTTPS tile URL with {z}, {x} and {y} (required)"
+msgstr ""
+
+#: includes/tile-fields.php:225
+msgid "Use a public URL on port 443 without a secret key. Save the template before testing."
+msgstr ""
+
+#: includes/tile-fields.php:228
+msgid "Attribution (required, text and HTTPS links only)"
+msgstr ""
+
+#: includes/tile-fields.php:232
+msgid "Maximum zoom (0 to 30)"
+msgstr ""
+
+#: includes/tile-fields.php:236
+msgid "Terms URL (optional)"
+msgstr ""
+
+#: includes/tile-fields.php:240
+msgid "Privacy policy URL (required for direct loading)"
+msgstr ""
+
+#: includes/tile-fields.php:255
+msgid "No API key required."
+msgstr ""
+
+#: includes/tile-fields.php:257
+msgid "The API key is configured in wp-config.php."
+msgstr ""
+
+#: includes/tile-fields.php:260
+msgid "An API key identifies your account to the provider. Visitors can see it when tiles load directly. Restrict it to your domain where possible."
+msgstr ""
+
+#: includes/tile-fields.php:266
+msgid "Open provider dashboard"
+msgstr ""
+
+#: includes/tile-fields.php:268
+msgid "Get an API key"
+msgstr ""
+
+#: includes/tile-fields.php:276
+msgid "Register your domain"
+msgstr ""
+
+#: includes/tile-fields.php:283
+msgid "This provider has no documented domain restriction steps."
+msgstr ""
+
+#: includes/tile-fields.php:291
+msgid "API key (required)"
+msgstr ""
+
+#: includes/tile-fields.php:294
+msgid "Leave blank to keep the saved key ending in"
+msgstr ""
+
+#: includes/tile-fields.php:295
+msgid "Remove saved key"
+msgstr ""
+
+#: includes/tile-fields.php:298
+msgid "To override the saved key, define this constant in wp-config.php:"
+msgstr ""
+
+#: includes/tile-route.php:132
+msgid "Tile access denied."
+msgstr ""
+
+#: includes/tile-route.php:335
+msgid "The provider could not supply a cacheable tile."
+msgstr ""
+
+#: includes/tile-settings.php:37
+msgid "Map tiles"
+msgstr ""
+
+#. translators: %s: tile provider name.
+#: includes/tile-settings.php:106
+#, php-format
+msgid "%s: Invalid API key. Use 8 to 256 letters, digits or . _ ~ - without spaces. The previous key was kept."
+msgstr ""
+
+#: includes/tile-settings.php:168
+msgid "Select a listed tile provider. The previous selection was kept."
+msgstr ""
+
+#: includes/tile-settings.php:173
+msgid "Enter a public HTTPS template on port 443 with {z}, {x} and {y}, attribution and a maximum zoom from 0 to 30. Optional links must use HTTPS. The previous settings were kept."
+msgstr ""
+
+#: includes/tile-settings.php:205
+msgid "To load tiles through this website, choose a provider that permits it, confirm permission if requested and enter a valid contact email. The previous settings were kept."
+msgstr ""
+
+#: includes/tile-settings.php:209
+msgid "Enter the provider’s HTTPS privacy policy URL for direct loading. The previous settings were kept."
+msgstr ""
+
+#: includes/tile-settings.php:309
+msgid "Could not clean up stored tiles. Check the uploads directory permissions and clear tile storage."
+msgstr ""
+
+#: includes/tile-storage.php:96
+msgid "Tile request limit reached. Try again later."
+msgstr ""
+
+#: includes/tile-storage.php:379
+msgid "Tile storage is temporarily unavailable."
+msgstr ""
+
+#: uninstall.php:66
+msgid "Could not clear all map tiles. Check upload permissions on each site and retry removal."
+msgstr ""
+
+#: assets/block.js:37
+msgid "Map settings"
+msgstr ""
+
+#: assets/editor.js:57
+msgid "Could not refresh the map location. Reload the editor."
+msgstr ""
+
+#: assets/settings.js:58
+msgid "Connection test failed. Reload the page and try again."
+msgstr ""
+
+#: block.json
+msgctxt "block title"
+msgid "atQuest Location Map"
+msgstr ""

@@ -1,0 +1,897 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: lt_LT\n"
+"Language-Team: atQuest\n"
+"Last-Translator: atQuest\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-14T12:03:20+00:00\n"
+"POT-Creation-Date: 2026-12-13T16:33:10+00:00\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > 19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? 1 : 2);\n"
+"Project-Id-Version: atQuest Location Map 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/atquest-location-map\n"
+"X-Domain: atquest-location-map\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: atquest-location-map.php:3
+#: includes/privacy.php:77
+#: includes/settings.php:20
+#: includes/settings.php:21
+#: includes/shortcode.php:24
+#: assets/block.js:11
+msgid "atQuest Location Map"
+msgstr "atQuest Location Map"
+
+#. Description of the plugin
+#: atquest-location-map.php:4
+msgid "Show published locations on a map with a location list and click-to-load tiles."
+msgstr "Rodykite paskelbtas vietas žemėlapyje ir sąraše. Žemėlapio fragmentai įkeliami spustelėjus."
+
+#. Author of the plugin
+#: atquest-location-map.php:8
+msgid "atQuest"
+msgstr "atQuest"
+
+#: includes/connection.php:19
+msgid "Access denied. Reload the settings page and try again."
+msgstr "Prieiga uždrausta. Iš naujo įkelkite nustatymų puslapį ir bandykite dar kartą."
+
+#: includes/connection.php:33
+msgid "The API key is invalid. Check the characters and length."
+msgstr "API raktas negalioja. Patikrinkite simbolius ir rakto ilgį."
+
+#: includes/connection.php:51
+msgid "The API key is missing or invalid. Enter a valid key and try again."
+msgstr "API rakto nėra arba jis negalioja. Įveskite galiojantį raktą ir bandykite dar kartą."
+
+#: includes/connection.php:53
+msgid "Save a valid tile provider before testing."
+msgstr "Prieš tikrindami išsaugokite tinkamą žemėlapių teikėją."
+
+#: includes/connection.php:84
+msgid "Could not reach the tile provider. Check the connection and try again."
+msgstr "Nepavyko susisiekti su žemėlapių teikėju. Patikrinkite ryšį ir bandykite dar kartą."
+
+#: includes/connection.php:90
+msgid "Connection successful. The provider returned an image."
+msgstr "Ryšys užmegztas. Teikėjas atsiuntė paveikslėlį."
+
+#: includes/connection.php:94
+msgid "The provider refused the request. Check the API key and domain restrictions."
+msgstr "Teikėjas atmetė užklausą. Patikrinkite API raktą ir domenų apribojimus."
+
+#: includes/connection.php:95
+msgid "The provider refused the request. Check your domain registration."
+msgstr "Teikėjas atmetė užklausą. Patikrinkite savo domeno registraciją."
+
+#: includes/connection.php:96
+msgid "The provider refused the tile request. Check the URL and provider terms."
+msgstr "Teikėjas atmetė žemėlapio fragmento užklausą. Patikrinkite URL ir teikėjo sąlygas."
+
+#: includes/connection.php:100
+msgid "Too many requests. Wait before testing again."
+msgstr "Per daug užklausų. Prieš tikrindami dar kartą šiek tiek palaukite."
+
+#: includes/connection.php:102
+msgid "Unexpected response. The provider did not return a tile image."
+msgstr "Netikėtas atsakymas. Teikėjas neatsiuntė žemėlapio fragmento."
+
+#. translators: %d: post ID when both title and place are empty.
+#: includes/data.php:206
+#, php-format
+msgid "Location %d"
+msgstr "Vieta %d"
+
+#: includes/editor.php:31
+msgid "Map location"
+msgstr "Vieta žemėlapyje"
+
+#: includes/editor.php:43
+msgid "Invalid coordinates. Enter latitude from -90 to 90 and longitude from -180 to 180. The previous location is unchanged."
+msgstr "Netinkamos koordinatės. Įveskite platumą nuo -90 iki 90 ir ilgumą nuo -180 iki 180. Ankstesnė vieta nepakeista."
+
+#: includes/editor.php:75
+msgid "This post has no map location yet."
+msgstr "Šiam įrašui dar nenurodyta vieta žemėlapyje."
+
+#: includes/editor.php:79
+msgid "Manual location"
+msgstr "Rankiniu būdu nurodyta vieta"
+
+#: includes/editor.php:79
+msgid "Location from place name"
+msgstr "Pagal vietovardį nustatyta vieta"
+
+#: includes/editor.php:116
+#: includes/editor.php:119
+msgid "Place"
+msgstr "Vietovardis"
+
+#: includes/editor.php:128
+msgid "View on OpenStreetMap"
+msgstr "Žiūrėti „OpenStreetMap“ žemėlapyje"
+
+#: includes/editor.php:131
+msgid "Latitude, longitude"
+msgstr "Platuma, ilguma"
+
+#: includes/editor.php:134
+msgid "Example: 12.34, -56.78 or 12,34; -56,78. Clear the field to remove the override and use the place name if geocoding is enabled."
+msgstr "Pavyzdys: 12.34, -56.78 arba 12,34; -56,78. Išvalykite lauką, kad pašalintumėte ranka įvestas koordinates. Jei įjungtas geokodavimas, tuomet bus naudojamas vietovardis."
+
+#: includes/editor.php:295
+msgid "No location found. Check the place name or enter coordinates."
+msgstr "Vieta nerasta. Patikrinkite vietovardį arba įveskite koordinates."
+
+#: includes/geocode.php:37
+msgid "The search service is busy. Save again later to look up this place."
+msgstr "Paieškos tarnyba užimta. Norėdami rasti šią vietą, vėliau dar kartą išsaugokite įrašą."
+
+#: includes/geocode.php:81
+msgid "The search service did not return a valid response. Try again later."
+msgstr "Paieškos tarnyba nepateikė tinkamo atsakymo. Bandykite vėliau."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:32
+#, php-format
+msgid "Your browser requests map tiles only from this website. The website obtains them from %s."
+msgstr "Jūsų naršyklė žemėlapio fragmentų prašo tik iš šios svetainės. Svetainė juos gauna iš teikėjo „%s“."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:35
+#, php-format
+msgid "Loading this map sends your IP address and this website’s address to %s."
+msgstr "Įkeliant šį žemėlapį jūsų IP adresas ir šios svetainės adresas siunčiami teikėjui „%s“."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:38
+#, php-format
+msgid "%s may place a cookie."
+msgstr "„%s“ gali įrašyti slapuką."
+
+#: includes/privacy.php:96
+msgid "This is a suggested text based on your current map settings. Check whether it matches your website. It is not legal advice."
+msgstr "Tai teksto pavyzdys, parengtas pagal dabartinius žemėlapio nustatymus. Patikrinkite, ar jis tinka jūsų svetainei. Tai nėra teisinė konsultacija."
+
+#. translators: %s: host of the configured place search service.
+#: includes/privacy.php:99
+#, php-format
+msgid "The plugin sends the place names of your locations to %s when an editor saves a page. Visitors’ data is not sent. If a place name relates to a person, mention this in your privacy policy."
+msgstr "Kai redaktorius išsaugo puslapį, įskiepis siunčia jūsų nurodytų vietų pavadinimus adresu %s. Lankytojų duomenys nesiunčiami. Jei vietovardis susijęs su asmeniu, paminėkite tai savo privatumo politikoje."
+
+#. translators: %1$s: tile provider name.
+#: includes/privacy.php:105
+#, php-format
+msgid "Our website shows a map with data from %1$s. Your browser requests the map from our website. Our server obtains the map from %1$s and stores a copy. %1$s does not receive your IP address from us. Our server processes your IP address, as it does for every visit."
+msgstr "Mūsų svetainėje rodomas žemėlapis su teikėjo „%1$s“ duomenimis. Jūsų naršyklė prašo žemėlapio iš mūsų svetainės. Mūsų serveris gauna žemėlapį iš teikėjo „%1$s“ ir išsaugo jo kopiją. „%1$s“ iš mūsų negauna jūsų IP adreso. Mūsų serveris tvarko jūsų IP adresą kaip ir per kiekvieną apsilankymą."
+
+#: includes/privacy.php:106
+msgid "“Turn off map” below a map turns off that map on the page you are viewing. It does not affect other pages."
+msgstr "Po žemėlapiu esantis mygtukas „Išjungti žemėlapį“ išjungia tą žemėlapį jūsų peržiūrimame puslapyje. Kitiems puslapiams tai neturi įtakos."
+
+#. translators: 1: tile provider name, 2: provider privacy policy URL.
+#: includes/privacy.php:109
+#, php-format
+msgid "Our website shows a map from %1$s. The map loads only after you choose to load it or accept it in our consent banner. Your browser then contacts %1$s directly. %1$s receives your IP address, the address of our website, technical browser data and the map area you view. Read the privacy policy of %1$s: %2$s."
+msgstr "Mūsų svetainėje rodomas teikėjo „%1$s“ žemėlapis. Žemėlapis įkeliamas tik tada, kai pasirenkate jį įkelti arba sutinkate su jo įkėlimu mūsų sutikimo juostoje. Tada jūsų naršyklė tiesiogiai susisiekia su teikėju „%1$s“. „%1$s“ gauna jūsų IP adresą, mūsų svetainės adresą, techninius naršyklės duomenis ir informaciją apie jūsų peržiūrimą žemėlapio sritį. Perskaitykite teikėjo „%1$s“ privatumo politiką: %2$s."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:112
+#, php-format
+msgid "%s may place a cookie named _cfuvid. It expires when you close your browser."
+msgstr "„%s“ gali įrašyti slapuką pavadinimu _cfuvid. Jis nustoja galioti uždarius naršyklę."
+
+#: includes/privacy.php:115
+msgid "If you ask us to remember your choice, we store the name of the map provider and an expiry date in your browser for up to 6 months."
+msgstr "Jei paprašote įsiminti jūsų pasirinkimą, jūsų naršyklėje iki 6 mėnesių saugome žemėlapių teikėjo pavadinimą ir galiojimo pabaigos datą."
+
+#. translators: %s: tile provider name.
+#: includes/privacy.php:118
+#, php-format
+msgid "“Turn off map” below a map turns off that map on the page you are viewing and deletes a remembered choice. If you accepted the map in our consent banner, withdraw your consent there. Until you do, the map loads again on the next page that shows it. Data already sent to %s is covered by its own privacy policy."
+msgstr "Po žemėlapiu esantis mygtukas „Išjungti žemėlapį“ išjungia tą žemėlapį jūsų peržiūrimame puslapyje ir pašalina įsimintą pasirinkimą. Jei sutikote įkelti žemėlapį mūsų sutikimo juostoje, ten pat atšaukite sutikimą. Kol to nepadarysite, žemėlapis bus vėl įkeltas kitame puslapyje, kuriame jis rodomas. Teikėjui „%s“ jau išsiųstiems duomenims taikoma jo paties privatumo politika."
+
+#: includes/provider-validation.php:119
+msgid "Use a public HTTPS service on port 443."
+msgstr "Naudokite viešai prieinamą HTTPS paslaugą per 443 prievadą."
+
+#: includes/providers.php:16
+msgid "Default"
+msgstr "Numatytasis"
+
+#: includes/providers.php:35
+msgid "Provider: OpenStreetMap Foundation, United Kingdom. According to its privacy policy it receives the IP address and referring website and uses a global network of cache servers. We measured no cookies."
+msgstr "Teikėjas: „OpenStreetMap Foundation“, Jungtinė Karalystė. Pagal savo privatumo politiką fondas gauna IP adresą ir nukreipiančios svetainės adresą bei naudoja pasaulinį podėlio serverių tinklą. Atlikę matavimus neaptikome nė vieno slapuko."
+
+#: includes/providers.php:36
+msgid "Free, without a service guarantee. OpenStreetMap discourages server caching and requires compliance with its tile usage policy."
+msgstr "Nemokama, paslauga negarantuojama. „OpenStreetMap“ nerekomenduoja laikyti duomenų serverio podėlyje ir reikalauja laikytis žemėlapio fragmentų naudojimo taisyklių."
+
+#: includes/providers.php:42
+msgid "PDOK BRT (Netherlands only)"
+msgstr "PDOK BRT (tik Nyderlanduose)"
+
+#: includes/providers.php:45
+msgid "Standard"
+msgstr "Standartinis"
+
+#: includes/providers.php:46
+msgid "Gray"
+msgstr "Pilkas"
+
+#: includes/providers.php:47
+msgid "Pastel"
+msgstr "Pastelinis"
+
+#: includes/providers.php:48
+msgid "Water"
+msgstr "Vanduo"
+
+#: includes/providers.php:54
+msgid "Provider: Kadaster, the Netherlands. According to its privacy policy it records IP addresses and any referring website. The location of its servers is not stated. We measured no cookies."
+msgstr "Teikėjas: „Kadaster“, Nyderlandai. Pagal savo privatumo politiką „Kadaster“ registruoja IP adresus ir nukreipiančią svetainę, jei tokia yra. Serverių vieta nenurodyta. Atlikę matavimus neaptikome nė vieno slapuko."
+
+#: includes/providers.php:55
+msgid "Free for commercial and personal use under CC BY 4.0. No server caching restriction was found."
+msgstr "Pagal CC BY 4.0 licenciją galima nemokamai naudoti komerciniais ir asmeniniais tikslais. Neradome apribojimų dėl laikymo serverio podėlyje."
+
+#: includes/providers.php:64
+msgid "Streets v4"
+msgstr "Streets v4"
+
+#: includes/providers.php:65
+msgid "Base v4"
+msgstr "Base v4"
+
+#: includes/providers.php:72
+msgid "Open API keys and select New key."
+msgstr "Atverkite „API keys“ ir pasirinkite „New key“."
+
+#: includes/providers.php:73
+msgid "Set the domain restrictions below."
+msgstr "Toliau nustatykite domenų apribojimus."
+
+#: includes/providers.php:74
+msgid "Save and copy the key."
+msgstr "Išsaugokite raktą ir jį nukopijuokite."
+
+#: includes/providers.php:77
+msgid "Find Allowed HTTP origins in the key settings."
+msgstr "Rakto nustatymuose raskite „Allowed HTTP origins“."
+
+#: includes/providers.php:78
+msgid "Enter one domain per line. Use example.org for the main domain and *.example.org for its subdomains."
+msgstr "Kiekvienoje eilutėje įveskite po vieną domeną. Pagrindiniam domenui naudokite example.org, o jo subdomenams – *.example.org."
+
+#: includes/providers.php:82
+msgid "Provider: MapTiler, Switzerland. According to its documentation it uses a worldwide network and keeps security data for up to 2 months. We measured one session cookie, _cfuvid, without a valid key."
+msgstr "Teikėjas: „MapTiler“, Šveicarija. Pagal savo dokumentaciją „MapTiler“ naudoja pasaulinį tinklą ir saugo saugumo duomenis iki 2 mėnesių. Atlikę matavimus be galiojančio rakto aptikome vieną seanso slapuką _cfuvid."
+
+#: includes/providers.php:83
+msgid "100,000 requests per month for non-commercial use only. Server caching requires a separate agreement."
+msgstr "100 000 užklausų per mėnesį tik nekomerciniam naudojimui. Laikymui serverio podėlyje reikia atskiro susitarimo."
+
+#: includes/providers.php:91
+msgid "Alidade Smooth"
+msgstr "Alidade Smooth"
+
+#: includes/providers.php:92
+msgid "Alidade Smooth Dark"
+msgstr "Alidade Smooth Dark"
+
+#: includes/providers.php:99
+#: includes/providers.php:122
+msgid "Open the dashboard."
+msgstr "Atverkite skydelį."
+
+#: includes/providers.php:100
+msgid "Choose Manage Properties and select your website."
+msgstr "Pasirinkite „Manage Properties“, tada pasirinkite savo svetainę."
+
+#: includes/providers.php:101
+msgid "Add your domain under Authentication Configuration."
+msgstr "Įtraukite savo domeną skiltyje „Authentication Configuration“."
+
+#: includes/providers.php:104
+msgid "Provider: Stadia Maps, United States. This plugin uses its EU address. According to its documentation that traffic is processed in Frankfurt and Paris, and its map addresses use no cookies. We measured no cookies."
+msgstr "Teikėjas: „Stadia Maps“, JAV. Šis įskiepis naudoja teikėjo ES adresą. Remiantis „Stadia Maps“ dokumentacija, šis duomenų srautas apdorojamas Frankfurte ir Paryžiuje, o teikėjo žemėlapių adresais slapukai nenaudojami. Atlikę matavimus neaptikome nė vieno slapuko."
+
+#: includes/providers.php:105
+msgid "200,000 credits per month for non-commercial use only."
+msgstr "200 000 kreditų per mėnesį tik nekomerciniam naudojimui."
+
+#: includes/providers.php:113
+msgid "Cycle"
+msgstr "Cycle"
+
+#: includes/providers.php:114
+msgid "Transport"
+msgstr "Transport"
+
+#: includes/providers.php:121
+msgid "Register or sign in."
+msgstr "Užsiregistruokite arba prisijunkite."
+
+#: includes/providers.php:123
+msgid "Copy the API key."
+msgstr "Nukopijuokite API raktą."
+
+#. translators: 1: linked map provider, 2: linked data provider.
+#: includes/providers.php:127
+#, php-format
+msgid "Maps © %1$s, Data %2$s"
+msgstr "Žemėlapiai © %1$s, duomenys %2$s"
+
+#: includes/providers.php:131
+msgid "Provider: Thunderforest, United Kingdom. According to its data processing agreement it processes data in Germany and the United States and keeps IP logs for 45 days. We measured no cookies without a valid key."
+msgstr "Teikėjas: „Thunderforest“, Jungtinė Karalystė. Pagal savo duomenų tvarkymo sutartį „Thunderforest“ tvarko duomenis Vokietijoje ir JAV, o IP adresų žurnalus saugo 45 dienas. Atlikę matavimus be galiojančio rakto neaptikome nė vieno slapuko."
+
+#: includes/providers.php:132
+msgid "150,000 tiles per month. Commercial use on the free plan is unconfirmed."
+msgstr "150 000 žemėlapio fragmentų per mėnesį. Nepatvirtinta, ar nemokamą planą galima naudoti komerciniais tikslais."
+
+#: includes/providers.php:137
+msgid "Custom"
+msgstr "Pasirinktinis"
+
+#: includes/providers.php:140
+msgid "You chose this provider yourself. Check its privacy policy for the data it receives, its cookies and the countries involved."
+msgstr "Šį teikėją pasirinkote patys. Jo privatumo politikoje patikrinkite, kokius duomenis jis gauna, kokius slapukus naudoja ir su kuriomis šalimis tai susiję."
+
+#: includes/providers.php:141
+msgid "Check usage limits and permissions with your provider."
+msgstr "Pasiteiraukite teikėjo apie naudojimo ribas ir leidimus."
+
+#: includes/settings.php:50
+msgid "Locations"
+msgstr "Vietos"
+
+#: includes/settings.php:56
+msgid "Geocoding"
+msgstr "Geokodavimas"
+
+#: includes/settings.php:105
+msgid "Choose a public post type and a place source."
+msgstr "Pasirinkite viešą įrašo tipą ir vietovardžio šaltinį."
+
+#: includes/settings.php:109
+msgid "Choose a published parent of this type or select Any parent."
+msgstr "Pasirinkite paskelbtą šio tipo tėvinį įrašą arba parinktį „Bet kuris tėvinis įrašas“."
+
+#: includes/settings.php:111
+msgid "Enter a metadata key of up to 255 letters, digits, underscores, dots or hyphens."
+msgstr "Įveskite ne ilgesnį kaip 255 simbolių metaduomenų raktą. Naudokite tik raides, skaitmenis, apatinius brūkšnius, taškus ir brūkšnelius."
+
+#: includes/settings.php:113
+msgid "Only an administrator can select a protected field."
+msgstr "Tik administratorius gali pasirinkti apsaugotą lauką."
+
+#: includes/settings.php:115
+msgid "Enter the row label for the place in the first table."
+msgstr "Įveskite pirmosios lentelės eilutės, kurioje yra vietovardis, žymą."
+
+#: includes/settings.php:180
+msgid "Enter comma-separated ISO two-letter country codes. Geocoding has been disabled."
+msgstr "Įveskite dviejų raidžių ISO šalių kodus, atskirtus kableliais. Geokodavimas išjungtas."
+
+#: includes/settings.php:181
+msgid "Enter a public HTTPS search URL on port 443 without credentials, parameters or a fragment. Geocoding has been disabled."
+msgstr "Įveskite viešą HTTPS paieškos URL su 443 prievadu be prisijungimo duomenų, parametrų ir fragmento. Geokodavimas išjungtas."
+
+#: includes/settings.php:209
+msgid "Save Changes"
+msgstr "Išsaugoti pakeitimus"
+
+#: includes/settings.php:213
+msgid "After you change these settings or a location, the plugin clears pages with a map from common page cache plugins. If you still see an old map, clear the cache of your hosting or CDN."
+msgstr "Pakeitus šiuos nustatymus ar vietą, įskiepis pašalina puslapius su žemėlapiu iš įprastų podėlio įskiepių podėlio. Jei vis dar matote seną žemėlapį, išvalykite savo prieglobos arba CDN podėlį."
+
+#: includes/settings.php:233
+msgid "Post type"
+msgstr "Įrašo tipas"
+
+#: includes/settings.php:241
+msgid "To change post types, select any parent and save first. You can then select a parent for hierarchical types."
+msgstr "Norėdami pakeisti įrašo tipą, pirmiausia pasirinkite „Bet kuris tėvinis įrašas“ ir išsaugokite pakeitimus. Jei įrašo tipas hierarchinis, tada galėsite pasirinkti tėvinį įrašą."
+
+#: includes/settings.php:249
+msgid "Place source"
+msgstr "Vietovardžio šaltinis"
+
+#: includes/settings.php:251
+msgid "Place in the Map location box"
+msgstr "Laukas „Vietovardis“ skiltyje „Vieta žemėlapyje“"
+
+#: includes/settings.php:252
+msgid "Existing custom field"
+msgstr "Esamas vartotojo laukas"
+
+#: includes/settings.php:253
+msgid "First table in the content"
+msgstr "Pirmoji turinio lentelė"
+
+#: includes/settings.php:257
+msgid "Custom field key"
+msgstr "Vartotojo lauko raktas"
+
+#: includes/settings.php:259
+msgid "The selected value will be public. Only enter a protected key starting with an underscore if it contains a public place name."
+msgstr "Pasirinkta reikšmė bus vieša. Apsaugotą raktą, prasidedantį apatiniu brūkšniu, įveskite tik tada, jei lauke yra viešai prieinamas vietovardis."
+
+#: includes/settings.php:262
+msgid "Table row label for place"
+msgstr "Vietovardžio eilutės žyma"
+
+#: includes/settings.php:266
+msgid "Table row label for name (optional)"
+msgstr "Pavadinimo eilutės žyma (neprivaloma)"
+
+#: includes/settings.php:268
+msgid "Use the label in the first cell and the value in the second. Capitalization and a final colon are ignored. The post title is used unless a table row supplies a name."
+msgstr "Pirmajame langelyje įrašykite žymą, antrajame – reikšmę. Didžiosios ir mažosios raidės neskiriamos, į dvitaškį pabaigoje neatsižvelgiama. Jei nė vienoje lentelės eilutėje nenurodytas pavadinimas, naudojamas įrašo pavadinimas."
+
+#: includes/settings.php:305
+msgid "Parent (direct children only)"
+msgstr "Tėvinis įrašas (tik vienu lygiu žemesni įrašai)"
+
+#: includes/settings.php:307
+msgid "Any parent"
+msgstr "Bet kuris tėvinis įrašas"
+
+#: includes/settings.php:314
+msgid "Find a parent by title"
+msgstr "Ieškoti tėvinio įrašo pagal pavadinimą"
+
+#: includes/settings.php:316
+msgid "Search"
+msgstr "Paieška"
+
+#: includes/settings.php:317
+msgid "Shows up to 50 matches and the saved parent. Searching reloads this page and discards unsaved changes."
+msgstr "Rodoma iki 50 atitikmenų ir išsaugotas tėvinis įrašas. Atliekant paiešką šis puslapis įkeliamas iš naujo, o neišsaugoti pakeitimai prarandami."
+
+#. translators: %d: number of public locations.
+#: includes/settings.php:347
+#: assets/block.js:35
+#, js-format,php-format
+msgid "Locations on the map: %d"
+msgstr "Vietų žemėlapyje: %d"
+
+#: includes/settings.php:352
+msgid "Posts without a location (up to 50)"
+msgstr "Įrašai be vietos (iki 50)"
+
+#: includes/settings.php:372
+msgid "When you save a public location without manual coordinates, the site sends the place name from the selected source and any country restriction to the search service below. The service receives the site URL, plugin name and version, and the server IP address. Results are cached."
+msgstr "Kai išsaugote viešą vietą be ranka įvestų koordinačių, svetainė toliau nurodytai paieškos tarnybai siunčia vietovardį iš pasirinkto šaltinio ir apribojimą pagal šalį, jei toks nustatytas. Tarnyba gauna svetainės URL, įskiepio pavadinimą ir versiją bei serverio IP adresą. Rezultatai saugomi podėlyje."
+
+#: includes/settings.php:373
+msgid "The default service is Nominatim, operated by the OpenStreetMap Foundation. Check the terms and privacy policy of any replacement service before enabling it."
+msgstr "Numatytoji paieškos tarnyba yra „Nominatim“. Ją valdo „OpenStreetMap Foundation“. Prieš įjungdami kitą tarnybą, patikrinkite jos sąlygas ir privatumo politiką."
+
+#: includes/settings.php:374
+msgid "Nominatim usage policy"
+msgstr "„Nominatim“ naudojimo taisyklės"
+
+#: includes/settings.php:375
+#: includes/tile-fields.php:108
+msgid "Privacy policy"
+msgstr "Privatumo politika"
+
+#: includes/settings.php:379
+msgid "Search service URL"
+msgstr "Paieškos tarnybos URL"
+
+#: includes/settings.php:383
+msgid "Country codes (optional)"
+msgstr "Šalių kodai (neprivalomi)"
+
+#: includes/settings.php:385
+msgid "Use two-letter ISO codes separated by commas, for example NL, BE."
+msgstr "Naudokite dviejų raidžių ISO kodus ir atskirkite juos kableliais, pavyzdžiui, NL, BE."
+
+#: includes/settings.php:388
+msgid "Place lookup"
+msgstr "Vietos paieška"
+
+#: includes/settings.php:390
+msgid "Enable geocoding and send place names to this service"
+msgstr "Įjungti geokodavimą ir siųsti vietovardžius šiai tarnybai"
+
+#: includes/shortcode.php:29
+#: assets/block.js:16
+msgid "Height in pixels"
+msgstr "Aukštis pikseliais"
+
+#: includes/shortcode.php:35
+#: assets/block.js:21
+msgid "Maximum initial zoom"
+msgstr "Didžiausias pradinis mastelio lygis"
+
+#: includes/shortcode.php:41
+#: assets/block.js:26
+msgid "Show location list"
+msgstr "Rodyti vietų sąrašą"
+
+#: includes/shortcode.php:44
+msgid "Yes"
+msgstr "Taip"
+
+#: includes/shortcode.php:45
+msgid "No"
+msgstr "Ne"
+
+#: includes/shortcode.php:118
+msgid "No locations to display."
+msgstr "Nėra vietų, kurias būtų galima rodyti."
+
+#: includes/shortcode.php:123
+msgid "Location map"
+msgstr "Vietų žemėlapis"
+
+#: includes/shortcode.php:127
+msgid "The map provider is unavailable."
+msgstr "Žemėlapių teikėjas nepasiekiamas."
+
+#: includes/shortcode.php:128
+msgid "Check map settings"
+msgstr "Patikrinti žemėlapio nustatymus"
+
+#: includes/shortcode.php:172
+msgid "Zoom in"
+msgstr "Artinti"
+
+#: includes/shortcode.php:173
+msgid "Zoom out"
+msgstr "Tolinti"
+
+#: includes/shortcode.php:174
+msgid "Close popup"
+msgstr "Užverti iškylantįjį langą"
+
+#: includes/shortcode.php:175
+msgid "Some map tiles could not load. You can still use the pins."
+msgstr "Kai kurių žemėlapio fragmentų nepavyko įkelti. Žymeklius vis tiek galite naudoti."
+
+#: includes/shortcode.php:182
+msgid "Provider privacy policy"
+msgstr "Teikėjo privatumo politika"
+
+#: includes/shortcode.php:186
+msgid "Remember my choice on this device for 6 months."
+msgstr "Įsiminti mano pasirinkimą šiame įrenginyje 6 mėnesius."
+
+#: includes/shortcode.php:188
+msgid "Load map"
+msgstr "Įkelti žemėlapį"
+
+#: includes/shortcode.php:190
+msgid "Interactive map"
+msgstr "Interaktyvus žemėlapis"
+
+#: includes/shortcode.php:192
+msgid "Use two fingers to move the map."
+msgstr "Žemėlapį stumkite dviem pirštais."
+
+#: includes/shortcode.php:194
+msgid "Turn off map"
+msgstr "Išjungti žemėlapį"
+
+#: includes/shortcode.php:196
+msgid "Enable JavaScript to use the interactive map. The locations are listed below."
+msgstr "Norėdami naudotis interaktyviu žemėlapiu, įjunkite „JavaScript“. Vietų sąrašas pateiktas toliau."
+
+#: includes/tile-fields.php:17
+msgid "Complianz detected"
+msgstr "Aptiktas „Complianz“"
+
+#: includes/tile-fields.php:18
+msgid "WP Consent API detected"
+msgstr "Aptikta „WP Consent API“"
+
+#: includes/tile-fields.php:19
+msgid "None"
+msgstr "Nėra"
+
+#: includes/tile-fields.php:22
+msgid "Allowed under the provider’s terms"
+msgstr "Leidžiama pagal teikėjo sąlygas"
+
+#: includes/tile-fields.php:23
+msgid "Not allowed under standard terms"
+msgstr "Pagal standartines sąlygas neleidžiama"
+
+#: includes/tile-fields.php:24
+msgid "Check permission with the provider first"
+msgstr "Pirmiausia patikrinkite, ar teikėjas tai leidžia"
+
+#: includes/tile-fields.php:30
+msgid "The saved tile provider is unavailable. Check the provider settings, required API key and permission to load tiles. The map cannot display tiles yet."
+msgstr "Išsaugotas žemėlapių teikėjas nepasiekiamas. Patikrinkite teikėjo nustatymus, privalomą API raktą ir leidimą įkelti žemėlapio fragmentus. Žemėlapio fragmentų dar negalima rodyti."
+
+#: includes/tile-fields.php:36
+msgid "Tile provider"
+msgstr "Žemėlapių teikėjas"
+
+#: includes/tile-fields.php:42
+msgid "Testing requests one tile from the provider using the saved settings and any new key you enter. It sends your site address and server IP address. Testing does not save changes."
+msgstr "Tikrindamas ryšį įskiepis prašo teikėjo vieno žemėlapio fragmento. Jis naudoja išsaugotus nustatymus ir naują raktą, jei jį įvedate. Įskiepis išsiunčia jūsų svetainės adresą ir serverio IP adresą. Tikrinant pakeitimai neišsaugomi."
+
+#: includes/tile-fields.php:57
+msgid "Map style"
+msgstr "Žemėlapio stilius"
+
+#: includes/tile-fields.php:69
+msgid "Visitors see:"
+msgstr "Lankytojai mato:"
+
+#: includes/tile-fields.php:75
+msgid "Checked on 13 December 2026. Providers can change this. This is an explanation, not legal advice."
+msgstr "Patikrinta 2026 m. gruodžio 13 d. Teikėjai gali tai pakeisti. Tai paaiškinimas, o ne teisinė konsultacija."
+
+#. translators: %s: date on which the usage terms were checked.
+#: includes/tile-fields.php:79
+#, php-format
+msgid "(checked %s)"
+msgstr "(patikrinta %s)"
+
+#. translators: 1: minimum zoom, 2: maximum zoom.
+#: includes/tile-fields.php:86
+#, php-format
+msgid "Zoom levels: %1$d to %2$d"
+msgstr "Mastelio lygiai: nuo %1$d iki %2$d"
+
+#: includes/tile-fields.php:91
+msgid "Attribution:"
+msgstr "Šaltinio nuoroda:"
+
+#: includes/tile-fields.php:94
+msgid "The free plan also requires the provider’s logo."
+msgstr "Naudojantis nemokamu planu taip pat reikia rodyti teikėjo logotipą."
+
+#: includes/tile-fields.php:97
+msgid "Caching on your server:"
+msgstr "Laikymas jūsų serverio podėlyje:"
+
+#: includes/tile-fields.php:101
+msgid "I confirm that this provider’s terms allow this website to store and serve its tiles."
+msgstr "Patvirtinu, kad teikėjo sąlygos leidžia šiai svetainei saugoti ir pateikti jo žemėlapio fragmentus."
+
+#: includes/tile-fields.php:105
+msgid "Terms of use"
+msgstr "Naudojimo sąlygos"
+
+#: includes/tile-fields.php:113
+msgid "Provider access"
+msgstr "Prieiga prie paslaugos"
+
+#: includes/tile-fields.php:116
+msgid "Connection"
+msgstr "Ryšys"
+
+#: includes/tile-fields.php:120
+msgid "Test the connection"
+msgstr "Patikrinti ryšį"
+
+#: includes/tile-fields.php:133
+msgid "Tile storage is not writable. Check the permissions and free space in the uploads directory. No new tiles can load."
+msgstr "Į žemėlapio fragmentų saugyklą rašyti negalima. Patikrinkite įkėlimų katalogo leidimus ir laisvą vietą. Naujų fragmentų įkelti negalima."
+
+#: includes/tile-fields.php:136
+msgid "Loading and consent"
+msgstr "Įkėlimas ir sutikimas"
+
+#: includes/tile-fields.php:139
+msgid "How tiles load"
+msgstr "Žemėlapio fragmentų įkėlimo būdas"
+
+#: includes/tile-fields.php:141
+msgid "Direct from the provider"
+msgstr "Tiesiai iš teikėjo"
+
+#: includes/tile-fields.php:142
+msgid "Through this website"
+msgstr "Per šią svetainę"
+
+#: includes/tile-fields.php:146
+msgid "Remember choice"
+msgstr "Įsiminti pasirinkimą"
+
+#: includes/tile-fields.php:148
+msgid "Let visitors remember their choice for direct loading"
+msgstr "Leisti lankytojams išsaugoti pasirinkimą dėl tiesioginio įkėlimo"
+
+#: includes/tile-fields.php:149
+msgid "Off by default. If you turn this on, visitors can tick a box to keep their choice. The plugin then stores the provider and an expiry date in the visitor’s browser. This storage may itself require consent or an entry in your cookie policy."
+msgstr "Pagal numatytuosius nustatymus ši parinktis išjungta. Jei ją įjungsite, lankytojai galės pažymėti langelį, kad išsaugotų savo pasirinkimą. Tada įskiepis lankytojo naršyklėje išsaugos teikėją ir galiojimo pabaigos datą. Dėl paties saugojimo gali reikėti sutikimo arba įrašo jūsų slapukų politikoje."
+
+#: includes/tile-fields.php:153
+msgid "Consent integration"
+msgstr "Integracija su sutikimo priemonėmis"
+
+#. translators: %s: consent category, marketing by default.
+#: includes/tile-fields.php:159
+#, php-format
+msgid "If Complianz or a plugin that supports the WP Consent API is active, maps load after the visitor accepts the %s category and stop after the visitor withdraws it. Without such a plugin, visitors use the button on the map."
+msgstr "Jei įjungtas „Complianz“ arba kitas įskiepis, palaikantis „WP Consent API“, žemėlapiai įkeliami lankytojui sutikus su kategorija „%s“. Lankytojui atšaukus sutikimą, įkėlimas sustabdomas. Jei tokio įskiepio nėra, lankytojai naudojasi žemėlapio mygtuku."
+
+#: includes/tile-fields.php:165
+msgid "Automatic loading"
+msgstr "Automatinis įkėlimas"
+
+#: includes/tile-fields.php:167
+msgid "Load maps without a click only when tiles come through this website."
+msgstr "Įkelti žemėlapius be spustelėjimo tik tada, kai fragmentai gaunami per šią svetainę."
+
+#: includes/tile-fields.php:169
+msgid "Loading tiles through this website uses disk space. OpenStreetMap discourages this and can block access without notice. The chosen provider’s terms apply."
+msgstr "Įkeliant žemėlapio fragmentus per šią svetainę naudojama vieta diske. „OpenStreetMap“ to nerekomenduoja ir gali užblokuoti prieigą be įspėjimo. Taikomos pasirinkto teikėjo sąlygos."
+
+#: includes/tile-fields.php:170
+msgid "The provider receives the server IP address, site address and contact email. The visitor’s IP address stays with this website."
+msgstr "Teikėjas gauna serverio IP adresą, svetainės adresą ir ryšiams skirtą el. pašto adresą. Lankytojo IP adresas lieka šioje svetainėje."
+
+#: includes/tile-fields.php:175
+msgid "Contact email (required when loading through this website, sent to the provider)"
+msgstr "El. pašto adresas ryšiams (privalomas įkeliant per šią svetainę, siunčiamas teikėjui)"
+
+#: includes/tile-fields.php:179
+msgid "Tile storage limit in MB (10 to 2048)"
+msgstr "Žemėlapio fragmentų saugyklos dydžio riba MB (nuo 10 iki 2048)"
+
+#: includes/tile-fields.php:183
+msgid "Storage used:"
+msgstr "Panaudota vietos:"
+
+#: includes/tile-fields.php:185
+msgid "Unavailable"
+msgstr "Nepasiekiama"
+
+#: includes/tile-fields.php:190
+msgid "Clear tile storage"
+msgstr "Išvalyti žemėlapio fragmentų saugyklą"
+
+#: includes/tile-fields.php:206
+msgid "Access denied."
+msgstr "Prieiga uždrausta."
+
+#: includes/tile-fields.php:209
+msgid "Could not clear tile storage. Check the uploads directory permissions."
+msgstr "Nepavyko išvalyti žemėlapio fragmentų saugyklos. Patikrinkite įkėlimų katalogo leidimus."
+
+#: includes/tile-fields.php:223
+msgid "HTTPS tile URL with {z}, {x} and {y} (required)"
+msgstr "Žemėlapio fragmentų HTTPS URL su {z}, {x} ir {y} (privalomas)"
+
+#: includes/tile-fields.php:225
+msgid "Use a public URL on port 443 without a secret key. Save the template before testing."
+msgstr "Naudokite viešą URL su 443 prievadu be slaptojo rakto. Prieš tikrindami išsaugokite šabloną."
+
+#: includes/tile-fields.php:228
+msgid "Attribution (required, text and HTTPS links only)"
+msgstr "Šaltinio nuoroda (privaloma, tik tekstas ir HTTPS nuorodos)"
+
+#: includes/tile-fields.php:232
+msgid "Maximum zoom (0 to 30)"
+msgstr "Didžiausias mastelio lygis (nuo 0 iki 30)"
+
+#: includes/tile-fields.php:236
+msgid "Terms URL (optional)"
+msgstr "Sąlygų URL (neprivalomas)"
+
+#: includes/tile-fields.php:240
+msgid "Privacy policy URL (required for direct loading)"
+msgstr "Privatumo politikos URL (privalomas įkeliant tiesiogiai)"
+
+#: includes/tile-fields.php:255
+msgid "No API key required."
+msgstr "API rakto nereikia."
+
+#: includes/tile-fields.php:257
+msgid "The API key is configured in wp-config.php."
+msgstr "API raktas nustatytas faile wp-config.php."
+
+#: includes/tile-fields.php:260
+msgid "An API key identifies your account to the provider. Visitors can see it when tiles load directly. Restrict it to your domain where possible."
+msgstr "Teikėjas atpažįsta jūsų paskyrą pagal API raktą. Kai žemėlapio fragmentai įkeliami tiesiogiai, lankytojai gali matyti raktą. Jei įmanoma, leiskite jį naudoti tik savo domene."
+
+#: includes/tile-fields.php:266
+msgid "Open provider dashboard"
+msgstr "Atverti teikėjo skydelį"
+
+#: includes/tile-fields.php:268
+msgid "Get an API key"
+msgstr "Gauti API raktą"
+
+#: includes/tile-fields.php:276
+msgid "Register your domain"
+msgstr "Užregistruoti savo domeną"
+
+#: includes/tile-fields.php:283
+msgid "This provider has no documented domain restriction steps."
+msgstr "Teikėjas neaprašė, kaip apriboti naudojimą pagal domeną."
+
+#: includes/tile-fields.php:291
+msgid "API key (required)"
+msgstr "API raktas (privalomas)"
+
+#: includes/tile-fields.php:294
+msgid "Leave blank to keep the saved key ending in"
+msgstr "Palikite lauką tuščią, jei norite išlaikyti išsaugotą raktą, kurio pabaiga yra"
+
+#: includes/tile-fields.php:295
+msgid "Remove saved key"
+msgstr "Pašalinti išsaugotą raktą"
+
+#: includes/tile-fields.php:298
+msgid "To override the saved key, define this constant in wp-config.php:"
+msgstr "Jei norite naudoti kitą raktą vietoj išsaugotojo, faile wp-config.php apibrėžkite šią konstantą:"
+
+#: includes/tile-route.php:132
+msgid "Tile access denied."
+msgstr "Prieiga prie žemėlapio fragmento uždrausta."
+
+#: includes/tile-route.php:335
+msgid "The provider could not supply a cacheable tile."
+msgstr "Teikėjas negalėjo pateikti žemėlapio fragmento, kurį būtų galima įrašyti į podėlį."
+
+#: includes/tile-settings.php:37
+msgid "Map tiles"
+msgstr "Žemėlapio fragmentai"
+
+#. translators: %s: tile provider name.
+#: includes/tile-settings.php:106
+#, php-format
+msgid "%s: Invalid API key. Use 8 to 256 letters, digits or . _ ~ - without spaces. The previous key was kept."
+msgstr "%s: netinkamas API raktas. Naudokite nuo 8 iki 256 simbolių be tarpų. Galite naudoti tik raides, skaitmenis ir simbolius „. _ ~ -“. Paliktas ankstesnis raktas."
+
+#: includes/tile-settings.php:168
+msgid "Select a listed tile provider. The previous selection was kept."
+msgstr "Pasirinkite žemėlapių teikėją iš sąrašo. Paliktas ankstesnis pasirinkimas."
+
+#: includes/tile-settings.php:173
+msgid "Enter a public HTTPS template on port 443 with {z}, {x} and {y}, attribution and a maximum zoom from 0 to 30. Optional links must use HTTPS. The previous settings were kept."
+msgstr "Nurodykite viešą HTTPS šabloną su 443 prievadu ir žymenimis {z}, {x} ir {y}, šaltinio nuorodą bei didžiausią mastelio lygį nuo 0 iki 30. Neprivalomos nuorodos turi naudoti HTTPS. Palikti ankstesni nustatymai."
+
+#: includes/tile-settings.php:205
+msgid "To load tiles through this website, choose a provider that permits it, confirm permission if requested and enter a valid contact email. The previous settings were kept."
+msgstr "Norėdami įkelti fragmentus per šią svetainę, pasirinkite tai leidžiantį teikėją. Jei prašoma, patvirtinkite leidimą. Įveskite galiojantį el. pašto adresą ryšiams. Palikti ankstesni nustatymai."
+
+#: includes/tile-settings.php:209
+msgid "Enter the provider’s HTTPS privacy policy URL for direct loading. The previous settings were kept."
+msgstr "Jei norite įkelti tiesiogiai, įveskite teikėjo privatumo politikos HTTPS URL. Palikti ankstesni nustatymai."
+
+#: includes/tile-settings.php:309
+msgid "Could not clean up stored tiles. Check the uploads directory permissions and clear tile storage."
+msgstr "Nepavyko sutvarkyti išsaugotų fragmentų. Patikrinkite įkėlimų katalogo leidimus ir išvalykite žemėlapio fragmentų saugyklą."
+
+#: includes/tile-storage.php:96
+msgid "Tile request limit reached. Try again later."
+msgstr "Pasiekta žemėlapio fragmentų užklausų riba. Bandykite vėliau."
+
+#: includes/tile-storage.php:379
+msgid "Tile storage is temporarily unavailable."
+msgstr "Žemėlapio fragmentų saugykla laikinai nepasiekiama."
+
+#: uninstall.php:66
+msgid "Could not clear all map tiles. Check upload permissions on each site and retry removal."
+msgstr "Nepavyko pašalinti visų žemėlapio fragmentų. Patikrinkite įkėlimo leidimus kiekvienoje svetainėje ir dar kartą bandykite pašalinti įskiepį."
+
+#: assets/block.js:37
+msgid "Map settings"
+msgstr "Žemėlapio nustatymai"
+
+#: assets/editor.js:57
+msgid "Could not refresh the map location. Reload the editor."
+msgstr "Nepavyko atnaujinti vietos žemėlapyje. Įkelkite redaktorių iš naujo."
+
+#: assets/settings.js:58
+msgid "Connection test failed. Reload the page and try again."
+msgstr "Ryšio patikra nepavyko. Iš naujo įkelkite puslapį ir bandykite dar kartą."
+
+#: block.json
+msgctxt "block title"
+msgid "atQuest Location Map"
+msgstr "atQuest Location Map"
